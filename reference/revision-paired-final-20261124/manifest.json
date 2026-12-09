@@ -1,0 +1,26 @@
+{
+  "status": "analyzed",
+  "snapshot_unix": 1795456907.1356938,
+  "recorded_cells": 360,
+  "planned_cells": 360,
+  "statuses": {
+    "success": 357,
+    "failed": 2,
+    "interrupted": 1
+  },
+  "source": "/home/julius/fast/resource_order_a2av/results/revision-concurrency-recover-20261123/summary.csv",
+  "source_sha256": "3d240d024f30dd074a0eeaf6cd3d4f529df0a78349de41e3a19dc7a78a9e93a2",
+  "script_sha256": "008b518a3cda75f549a4e38c5e3c93329bad9d0a76a0f62ec362f43d8d5fa5c4",
+  "gate_sha256": "bfe504a713a6b6fad057037972a1d8ef152bd0172d1d3b329e1aaeb0bfef1fef",
+  "planned_input_seeds": [
+    83,
+    97,
+    109,
+    131,
+    149
+  ],
+  "statistics": "descriptive, paired; no p-values or confidence intervals",
+  "gate_is_derived_not_new_run": true,
+  "result_json_fields_verified": true,
+  "interrupted_policy": "Excluded from timings; existing directory verified only."
+}

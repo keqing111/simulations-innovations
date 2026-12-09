@@ -1,0 +1,282 @@
+{
+  "case": "case6-four-slot-fixed-tree-pilot-20261130",
+  "source": "/home/julius/fast/resource_order_a2av/results/four-slot-coordinated-20261130/case6-four-slot-fixed-tree-pilot-20261130",
+  "baseline_delivery_ns": 3219508,
+  "source_plan_sha256": "ecb751f66fbdd494e34f1aece5bc3556c0dde69468b748c8766551a2e508b366",
+  "status": "planning",
+  "order_generation_s": 0.09118349899654277,
+  "proxy_before_us": 2757.22146,
+  "proxy_after_us": 2746.629025,
+  "swaps": 32,
+  "passes": 5,
+  "diagnostic": {
+    "initial_cost_us": 2757.22146,
+    "final_cost_us": 2746.629025,
+    "passes": 5,
+    "swaps": [
+      {
+        "position": 0,
+        "decrease_us": 8.857605000000035
+      },
+      {
+        "position": 23,
+        "decrease_us": 0.08571999999999491
+      },
+      {
+        "position": 24,
+        "decrease_us": 0.08877499999999827
+      },
+      {
+        "position": 25,
+        "decrease_us": 0.270035
+      },
+      {
+        "position": 26,
+        "decrease_us": 0.21520999999999546
+      },
+      {
+        "position": 27,
+        "decrease_us": 0.043115000000000236
+      },
+      {
+        "position": 34,
+        "decrease_us": 0.0592649999999999
+      },
+      {
+        "position": 62,
+        "decrease_us": 0.012795000000000556
+      },
+      {
+        "position": 64,
+        "decrease_us": 0.006175000000000708
+      },
+      {
+        "position": 72,
+        "decrease_us": 0.011384999999998868
+      },
+      {
+        "position": 75,
+        "decrease_us": 0.001194999999999169
+      },
+      {
+        "position": 76,
+        "decrease_us": 0.006290000000001683
+      },
+      {
+        "position": 77,
+        "decrease_us": 0.02238999999999791
+      },
+      {
+        "position": 78,
+        "decrease_us": 0.011515000000001052
+      },
+      {
+        "position": 79,
+        "decrease_us": 0.0020199999999999108
+      },
+      {
+        "position": 82,
+        "decrease_us": 0.006549999999999834
+      },
+      {
+        "position": 86,
+        "decrease_us": 0.005360000000001364
+      },
+      {
+        "position": 99,
+        "decrease_us": 0.0029849999999997934
+      },
+      {
+        "position": 100,
+        "decrease_us": 0.009375000000000355
+      },
+      {
+        "position": 103,
+        "decrease_us": 0.0019299999999997652
+      },
+      {
+        "position": 121,
+        "decrease_us": 0.0040399999999998215
+      },
+      {
+        "position": 122,
+        "decrease_us": 0.0015200000000001879
+      },
+      {
+        "position": 123,
+        "decrease_us": 0.0006549999999996281
+      },
+      {
+        "position": 24,
+        "decrease_us": 0.13297500000000184
+      },
+      {
+        "position": 23,
+        "decrease_us": 0.1476249999999979
+      },
+      {
+        "position": 22,
+        "decrease_us": 0.05482500000000101
+      },
+      {
+        "position": 21,
+        "decrease_us": 0.006425000000000125
+      },
+      {
+        "position": 22,
+        "decrease_us": 0.030895000000001005
+      },
+      {
+        "position": 25,
+        "decrease_us": 0.09645999999999333
+      },
+      {
+        "position": 26,
+        "decrease_us": 0.17051999999999978
+      },
+      {
+        "position": 28,
+        "decrease_us": 0.05471000000000359
+      },
+      {
+        "position": 24,
+        "decrease_us": 0.17209499999999878
+      }
+    ],
+    "slots": 4,
+    "matching_order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      26,
+      22,
+      21,
+      27,
+      24,
+      28,
+      25,
+      29,
+      23,
+      30,
+      31,
+      32,
+      33,
+      35,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      62,
+      65,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      72,
+      74,
+      76,
+      77,
+      78,
+      79,
+      80,
+      75,
+      81,
+      83,
+      82,
+      84,
+      85,
+      87,
+      86,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      100,
+      101,
+      99,
+      102,
+      104,
+      103,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      122,
+      123,
+      124,
+      121,
+      125,
+      126
+    ],
+    "matchings": 127,
+    "resources": 300,
+    "capacity_bound_us": 2723.965039999999,
+    "interpretation": "resource overlap score only; not predicted ns-3 completion time",
+    "export": "unchanged whole messages and matching groups; FIFO order only"
+  }
+}

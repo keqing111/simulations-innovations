@@ -1,0 +1,6 @@
+{
+  "scale":"8", "topology":"tree", "engine":"legacy", "slots":1, "pool_mode":"shared",
+  "planning_timeout_s":1800, "network_timeout_s":120, "max_scans":4000,
+  "methods":["spreadout","scalar","resource-order"],
+  "cells":[{"seed":83,"load":"zipf","kib_per_rank":64}]
+}

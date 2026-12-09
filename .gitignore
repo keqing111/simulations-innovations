@@ -1,0 +1,13 @@
+**/__pycache__/
+**/.pytest_cache/
+**/.tools/
+**/build/
+**/results/
+**/paper/
+**/poster/
+*.pyc
+.venv/
+verification-local/
+*.log
+*.o
+*.so

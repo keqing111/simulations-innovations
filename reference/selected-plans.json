@@ -1,0 +1,87 @@
+[
+  {
+    "path": "resource_order_a2av/results/tree-heldout83-4m-leximax-01/final/plan.json",
+    "bytes": 1869703,
+    "sha256": "54fda9985fe52755210afe9b182d44d0d1727d76899dc4b2843e9e7d7ef5ce68"
+  },
+  {
+    "path": "resource_order_a2av/results/tree-heldout97-4m-leximax-01/final/plan.json",
+    "bytes": 1869703,
+    "sha256": "45a71778ec0bc6431eec197b0ae2e3f0c39cb1799c54c9c4536d3f3ea49ae636"
+  },
+  {
+    "path": "resource_order_a2av/results/tree-heldout109-4m-leximax-01/final/plan.json",
+    "bytes": 1869703,
+    "sha256": "394cb677e8738f24e892e2276565daf34ceafd81d9188a6b1afdd7d18032a915"
+  },
+  {
+    "path": "resource_order_a2av/results/tree-heldout131-4m-leximax-01/final/plan.json",
+    "bytes": 1869703,
+    "sha256": "6a8b1446b2e97b3c8ede9ede01cd89d5da26acf0122f4d60dffc2c24200ae5ba"
+  },
+  {
+    "path": "resource_order_a2av/results/tree-heldout149-4m-leximax-01/final/plan.json",
+    "bytes": 1869703,
+    "sha256": "e1fcd613037159891001462073001326641852370733432c1cdc33a1e82f404a"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared0/demand.json",
+    "bytes": 1196625,
+    "sha256": "1d00d447c2793be16e7d83b9d5b422f85fa8901f4df6e7285d9459b07ea6f7f3"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared100/demand.json",
+    "bytes": 1196601,
+    "sha256": "14308d61ff768a27a2f6f4b3813b1c2aece030d8a929448843c7e88cdfed78d1"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/demand.json",
+    "bytes": 1198418,
+    "sha256": "2ff5a3ff7a2e10e7678fcb947012638afa285988390eb27f4736004ae5f758a2"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared0/demand.json",
+    "bytes": 1204049,
+    "sha256": "d9ed04d44def0c0754c0f400ed53be3c97e63138f3686d59d2c1f5cdefb2724d"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared100/demand.json",
+    "bytes": 1204033,
+    "sha256": "09abd775da559cc7bcaf940dbe74f4c384f0a52c5f890d4d001d6b64314fee8c"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared25/demand.json",
+    "bytes": 1205736,
+    "sha256": "532c45fb200d5b344466e42cd0a35d0321b41f6ba5324977ad2b139e9e8d6ffd"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared0/window-planner-plan/plan.json",
+    "bytes": 1559528,
+    "sha256": "5f503b059b782bad3918b74c817f871a013d1ad2bbfd4552d53c302afa64ed39"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared100/window-planner-plan/plan.json",
+    "bytes": 1559504,
+    "sha256": "67a404bb367e7f884f06a5b9d4acd1ac826bb76c09e3eb16b688f3fbc44bd1c5"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/window-planner-plan/plan.json",
+    "bytes": 1561321,
+    "sha256": "8b1ae985487412d6e971d0b661b344568197447d139f91b343af4e49234e3b7b"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared0/window-planner-plan/plan.json",
+    "bytes": 1566952,
+    "sha256": "aff68aa443989172900f989df646d7953262b16696cbea258e90ade21e72beb6"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared100/window-planner-plan/plan.json",
+    "bytes": 1566936,
+    "sha256": "4dc369101d6d374763b56f0c02cb25d1c3b06fb5e64d1defa425a44458009149"
+  },
+  {
+    "path": "resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-4m-shared25/window-planner-plan/plan.json",
+    "bytes": 1568639,
+    "sha256": "24664394e6f2e6e168277c7ab6abcaa806a63cbacc2268eab774e9dd8dbefa76"
+  }
+]

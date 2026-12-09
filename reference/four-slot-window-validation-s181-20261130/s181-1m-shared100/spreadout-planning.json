@@ -1,0 +1,12 @@
+{
+  "seed": 181,
+  "mib": 1,
+  "shared_percent": 100,
+  "case": "s181-1m-shared100",
+  "method": "spreadout",
+  "status": "planning",
+  "demand_sha256": "14308d61ff768a27a2f6f4b3813b1c2aece030d8a929448843c7e88cdfed78d1",
+  "order_generation_s": 0.014839658993878402,
+  "preparation_s": 0.4097997469943948,
+  "diagnostic": {}
+}

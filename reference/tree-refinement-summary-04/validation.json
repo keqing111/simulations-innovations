@@ -1,0 +1,25 @@
+{
+  "registered": 5,
+  "complete": 5,
+  "aggregate_released": true,
+  "vs_old_geomean": 1.0650046082539186,
+  "vs_best_geomean": 1.1959995216781112,
+  "vs_old_range": [
+    1.0156695183639088,
+    1.1006620858653513
+  ],
+  "vs_best_range": [
+    1.1636396937593667,
+    1.2369323129704763
+  ],
+  "old_win_tie_loss": [
+    5,
+    0,
+    0
+  ],
+  "best_win_tie_loss": [
+    5,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "success",
+  "command": [
+    "/home/julius/fast/resource_order_a2av/.tools/packet-dag-backend-43f12d29ef4dd010/SimAI_packet_dag",
+    "-t",
+    "0",
+    "-n",
+    "/home/julius/fast/resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/window-planner/topology.txt",
+    "-c",
+    "/home/julius/fast/resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/window-planner/ns3.conf",
+    "-w",
+    "/home/julius/fast/resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/window-planner/workload.txt",
+    "-s",
+    "/home/julius/fast/resource_order_a2av/results/four-slot-window-validation-s181-20261130/s181-1m-shared25/window-planner/schedule.csv"
+  ],
+  "pool_mode": "shared",
+  "remote_slots": 4,
+  "local_slots": 4,
+  "graph_sha256": "ddef0ac0146b07b44ee3f4e24550a3485e86b3d9253a0d6725c9a6b1ef12e1dd",
+  "backend_sha256": "70e21d1d6f7f6879c609b26fab649311216a3e7629414c38b36a6bb28b7039d2",
+  "adapter_sha256": "05b982344c62a5aa0cdcedc0424b0c0095d43432ad3f23b628781796f016579f",
+  "libraries": {
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-applications-debug.so": "eeb7f257509445997de25837d1ce883ee7e9d87640f0cdf1ea0826099357d554",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-bridge-debug.so": "b44213b4f4509fddef9984223eee730dfcd573a0c88bfb8c73186fc9db995a56",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-config-store-debug.so": "2433a2197cf98b3f4e66abead592d1dcfc29f9618b48025a59dd629a751198da",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-core-debug.so": "5ea780bf19c59ac8c0dd49905a5190db0e079a3f425d98b865a7c2d5ced27a3c",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-internet-debug.so": "068c5954124c8e10c171b0da98fcfc5704d2760465d68d343e7e5ad797b35947",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-mtp-debug.so": "d854bdb75e4bcc85d64284a0eb63e24085d4f2f93d9cca66e7488ba85c58d14f",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-point-to-point-debug.so": "24b1c0a5d2dc5d494a4a2fb418595351ed9c5ebe8596e19c886723787186e268",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-stats-debug.so": "36d08698843710b1e4d92b6066b460ffd1b4fc06010789222cc4e410a04bc100",
+    "/home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-traffic-control-debug.so": "1b20ecc73db9d91bbae0881fb4e8cd62b5d7bce00541482715e413ab526837b4",
+    "/home/julius/fast/resource_order_a2av/.tools/queue-initialized-53632af5eeda998e/libns3.36.1-network-debug.so": "4ab5ec630c42d8756c533349a8b6b158c35b8731954d101253fd1bbc7040a761"
+  },
+  "topology_sha256": "311ec2d699efdcfea2673df5d65bde6c67b68eb6cdd9c3b8ade33c4cd50ac344",
+  "routes_sha256": "665d5a36c1233bcae4b07ff3c60f20783756b289243ba15686c2f6ab48e0f160",
+  "simulation_config_sha256": "d262d3e7abffcdced9a30c712f9294366fc8fa343219917f9f9d0be804da4cb6",
+  "queue_fix": {
+    "manifest": "/home/julius/fast/resource_order_a2av/.tools/queue-initialized-53632af5eeda998e/manifest.json",
+    "manifest_sha256": "98d466eec6f44ad970f8bab288411e9dab6ea39fa8462c4cd0857f623300cab8",
+    "loader": "\tlinux-vdso.so.1 (0x00007ffc129fd000)\n\tlibns3.36.1-mtp-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-mtp-debug.so (0x00007a7d36daf000)\n\tlibns3.36.1-applications-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-applications-debug.so (0x00007a7d36800000)\n\tlibns3.36.1-point-to-point-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-point-to-point-debug.so (0x00007a7d3666a000)\n\tlibns3.36.1-internet-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-internet-debug.so (0x00007a7d35c00000)\n\tlibns3.36.1-network-debug.so => /home/julius/fast/resource_order_a2av/.tools/queue-initialized-53632af5eeda998e/libns3.36.1-network-debug.so (0x00007a7d35800000)\n\tlibns3.36.1-core-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-core-debug.so (0x00007a7d35400000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007a7d35000000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007a7d36583000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007a7d36d80000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007a7d34c00000)\n\tlibns3.36.1-stats-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-stats-debug.so (0x00007a7d352df000)\n\tlibns3.36.1-bridge-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-bridge-debug.so (0x00007a7d35bbb000)\n\tlibns3.36.1-traffic-control-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-traffic-control-debug.so (0x00007a7d34a0b000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007a7d36f13000)\n\tlibns3.36.1-config-store-debug.so => /home/julius/fast/resource_order_a2av/.tools/backend-source-rebuild-02/source/build/lib/libns3.36.1-config-store-debug.so (0x00007a7d36d46000)\n"
+  },
+  "returncode": 0,
+  "delivery_ns": 793985,
+  "ack_drain_ns": 798388,
+  "physical_messages": 16256,
+  "physical_bytes": 134217728,
+  "peak_slots": {
+    "local_send": 0,
+    "local_receive": 0,
+    "remote_send": 4,
+    "remote_receive": 4
+  },
+  "wall_s": 23.336767115994007
+}

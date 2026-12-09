@@ -1,0 +1,10 @@
+method,label,delivery_ns,delivery_ms,resource_order_reduction_pct
+spreadout,Cyclic,3355168,3.355168,11.96074235328901
+spreadout-server,Interleaved cyclic,3479092,3.479092,15.096668900966115
+pairwise-xor,XOR,3340695,3.340695,11.579327056196387
+pairwise-xor-server,Interleaved XOR,3730552,3.730552,20.819626693315097
+small-first,Shortest first,3873889,3.873889,23.749364011204243
+large-first,Longest first,4074217,4.074217,27.498584390571246
+no-resource,Isolated-time greedy,3008759,3.008759,1.8244731465697273
+cover-joint,Scalar joint,3015391,3.015391,2.040398740992466
+leximax,Resource-Order,2953865,2.953865,0.0

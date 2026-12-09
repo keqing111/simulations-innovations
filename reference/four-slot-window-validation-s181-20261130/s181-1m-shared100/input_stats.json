@@ -1,0 +1,7 @@
+{
+  "max_receive_bytes": 36218344,
+  "min_receive_bytes": 107656,
+  "capacity_bound_us": 947.326620000001,
+  "messages": 16256,
+  "bytes": 134217728
+}

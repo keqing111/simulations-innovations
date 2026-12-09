@@ -1,0 +1,10 @@
+{
+  "status": "source_archive_verified",
+  "archive": "/home/julius/fast/resource_order_a2av/results/backend-source-package-01/backend-sources.tar.gz",
+  "archive_sha256": "1dc1d970362a60696529614a7336fefbf366ee139424516e4ea53a53dd1c1a7a",
+  "archive_bytes": 42975641,
+  "source_files": 3930,
+  "build_manifest_sha256": "b0e5148ac6a26a4a60030a25cb101aaa3afc7fd535a5000c3646cc3199b851a1",
+  "excludes": "Old build objects, executables, shared libraries, caches, experiment outputs, manuscripts and repository metadata; only manifest-listed source files included.",
+  "scope": "Exact sources of the successful local build. System compiler/libraries still required; not a container or clean-machine certificate."
+}

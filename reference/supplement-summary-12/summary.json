@@ -1,0 +1,962 @@
+{
+  "cells": [
+    {
+      "case": "classical",
+      "seed": 83,
+      "path": "results/supplement-classical-s83-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "isolated-group",
+          "status": "success",
+          "delivery_ns": 4358964,
+          "planning_s": 24.85794876900036,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-classical-s83-01/isolated-group"
+        }
+      ]
+    },
+    {
+      "case": "classical",
+      "seed": 97,
+      "path": "results/supplement-classical-s97-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "isolated-group",
+          "status": "success",
+          "delivery_ns": 4262127,
+          "planning_s": 22.84925420500076,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-classical-s97-01/isolated-group"
+        }
+      ]
+    },
+    {
+      "case": "classical",
+      "seed": 109,
+      "path": "results/supplement-classical-s109-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "isolated-group",
+          "status": "success",
+          "delivery_ns": 5366862,
+          "planning_s": 24.60188212399953,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-classical-s109-01/isolated-group"
+        }
+      ]
+    },
+    {
+      "case": "classical",
+      "seed": 131,
+      "path": "results/supplement-classical-s131-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "isolated-group",
+          "status": "success",
+          "delivery_ns": 4003111,
+          "planning_s": 22.773781076000887,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-classical-s131-01/isolated-group"
+        }
+      ]
+    },
+    {
+      "case": "classical",
+      "seed": 149,
+      "path": "results/supplement-classical-s149-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "isolated-group",
+          "status": "success",
+          "delivery_ns": 5075080,
+          "planning_s": 20.394545830000425,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-classical-s149-01/isolated-group"
+        }
+      ]
+    },
+    {
+      "case": "shared",
+      "seed": 83,
+      "path": "results/supplement-shared-s83-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 5550356,
+          "planning_s": 0.018088496995915193,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 4951547,
+          "planning_s": 0.016534488000615966,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 5450145,
+          "planning_s": 0.019413822003116366,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 5048064,
+          "planning_s": 0.016684181995515246,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 32597298,
+          "planning_s": 0.013475596999342088,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 38361405,
+          "planning_s": 0.010746683001343627,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 6008592,
+          "planning_s": 16.881064082001103,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 5149728,
+          "planning_s": 24.82622539899603,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 4966106,
+          "planning_s": 1302.98335812,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s83-01/leximax"
+        }
+      ]
+    },
+    {
+      "case": "shared",
+      "seed": 97,
+      "path": "results/supplement-shared-s97-02",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 5459915,
+          "planning_s": 0.01605802300036885,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 4922615,
+          "planning_s": 0.020738482002343517,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 5497527,
+          "planning_s": 0.022783209002227522,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 5014108,
+          "planning_s": 0.018071674996463116,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 32389881,
+          "planning_s": 0.018099865003023297,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 37663085,
+          "planning_s": 0.01101865799864754,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 5892651,
+          "planning_s": 17.142161636998935,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 4935758,
+          "planning_s": 8.82478631399863,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 4755028,
+          "planning_s": 2480.5988283680053,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s97-02/leximax"
+        }
+      ]
+    },
+    {
+      "case": "shared",
+      "seed": 109,
+      "path": "results/supplement-shared-s109-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 5756979,
+          "planning_s": 0.013464827999996487,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 5223393,
+          "planning_s": 0.01667351499781944,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 5640174,
+          "planning_s": 0.01283506600157125,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 5038506,
+          "planning_s": 0.015223713002342265,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 33962430,
+          "planning_s": 0.014087130999541841,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 37676665,
+          "planning_s": 0.011307625005429145,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 6386375,
+          "planning_s": 19.43893861900142,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 5205635,
+          "planning_s": 45.494674718996976,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 5205635,
+          "planning_s": 4.994501178000064,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-shared-s109-01/leximax"
+        }
+      ]
+    },
+    {
+      "case": "small",
+      "seed": 83,
+      "path": "results/supplement-small-s83-stop-01",
+      "status": "evaluated_early_stop",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 1533182,
+          "planning_s": 0.014856869995128363,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 1485930,
+          "planning_s": 0.014691574004245922,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 1366213,
+          "planning_s": 0.016401611996116117,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 1427858,
+          "planning_s": 0.020016602000396233,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 2427280,
+          "planning_s": 0.0185964049960603,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 2472877,
+          "planning_s": 0.01832832399668405,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 1455151,
+          "planning_s": 18.877599198000098,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 1330820,
+          "planning_s": 4033.927499274003,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-02/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 1326301,
+          "planning_s": 98.87878882599762,
+          "stopping": "author_stopped",
+          "stationary": false,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s83-stop-01/leximax"
+        }
+      ]
+    },
+    {
+      "case": "small",
+      "seed": 97,
+      "path": "results/supplement-small-s97-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 1524590,
+          "planning_s": 0.01810078699782025,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 1491734,
+          "planning_s": 0.014214062997780275,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 1398818,
+          "planning_s": 0.017456957000831608,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 1453375,
+          "planning_s": 0.015449403996171895,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 2424543,
+          "planning_s": 0.01748990900523495,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 2473770,
+          "planning_s": 0.010253316999296658,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 1465188,
+          "planning_s": 17.67282104500191,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 1319587,
+          "planning_s": 4035.422932604997,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 1304817,
+          "planning_s": 1628.9478953240032,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s97-01/leximax"
+        }
+      ]
+    },
+    {
+      "case": "small",
+      "seed": 109,
+      "path": "results/supplement-small-s109-01",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 1517619,
+          "planning_s": 0.023114724004699383,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/spreadout"
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 1492718,
+          "planning_s": 0.01882720199500909,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/spreadout-server"
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 1398537,
+          "planning_s": 0.018925208001746796,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/pairwise-xor"
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 1447823,
+          "planning_s": 0.01767445800214773,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/pairwise-xor-server"
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 2396589,
+          "planning_s": 0.019416129995079245,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/small-first"
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 2398351,
+          "planning_s": 0.011641026998404413,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/large-first"
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 1468523,
+          "planning_s": 20.523816799002816,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/no-resource"
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 1318916,
+          "planning_s": 4608.524989317004,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 1322689,
+          "planning_s": 911.8910587779974,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-small-s109-01/leximax"
+        }
+      ]
+    },
+    {
+      "case": "balanced",
+      "seed": 83,
+      "path": "results/supplement-balanced-s83-02",
+      "status": "completed",
+      "results": [
+        {
+          "method": "spreadout",
+          "status": "success",
+          "delivery_ns": 3092612,
+          "planning_s": 0.010150371999770869,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/spreadout",
+          "reused": true
+        },
+        {
+          "method": "spreadout-server",
+          "status": "success",
+          "delivery_ns": 3216815,
+          "planning_s": 0.017218356995726936,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/spreadout-server",
+          "reused": true
+        },
+        {
+          "method": "pairwise-xor",
+          "status": "success",
+          "delivery_ns": 3912584,
+          "planning_s": 0.011617051000939682,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/pairwise-xor",
+          "reused": true
+        },
+        {
+          "method": "pairwise-xor-server",
+          "status": "success",
+          "delivery_ns": 3873738,
+          "planning_s": 0.014700970001285896,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/pairwise-xor-server",
+          "reused": true
+        },
+        {
+          "method": "small-first",
+          "status": "success",
+          "delivery_ns": 4697640,
+          "planning_s": 0.008274150000943337,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/small-first",
+          "reused": true
+        },
+        {
+          "method": "large-first",
+          "status": "success",
+          "delivery_ns": 4433754,
+          "planning_s": 0.009029159999045078,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/large-first",
+          "reused": true
+        },
+        {
+          "method": "no-resource",
+          "status": "success",
+          "delivery_ns": 3981262,
+          "planning_s": 16.20706425699609,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-01/no-resource",
+          "reused": true
+        },
+        {
+          "method": "cover-joint",
+          "status": "success",
+          "delivery_ns": 3038854,
+          "planning_s": 8.338126080998336,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-02/cover-joint"
+        },
+        {
+          "method": "leximax",
+          "status": "success",
+          "delivery_ns": 2984572,
+          "planning_s": 83.82280881800398,
+          "path": "/home/julius/fast/resource_order_a2av/results/supplement-balanced-s83-02/leximax"
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "classical",
+      "seed": 83,
+      "classic_ns": 4358964,
+      "old_ns": 3291316,
+      "new_ns": 3085569,
+      "prior_best_ns": 3816640,
+      "new_speedup": 1.4126937365523182
+    },
+    {
+      "case": "classical",
+      "seed": 97,
+      "classic_ns": 4262127,
+      "old_ns": 3221852,
+      "new_ns": 3172146,
+      "prior_best_ns": 3691235,
+      "new_speedup": 1.3436099725548571
+    },
+    {
+      "case": "classical",
+      "seed": 109,
+      "classic_ns": 5366862,
+      "old_ns": 3384050,
+      "new_ns": 3121884,
+      "prior_best_ns": 3740350,
+      "new_speedup": 1.7191099989621652
+    },
+    {
+      "case": "classical",
+      "seed": 131,
+      "classic_ns": 4003111,
+      "old_ns": 3294157,
+      "new_ns": 3107761,
+      "prior_best_ns": 3695862,
+      "new_speedup": 1.288101305087489
+    },
+    {
+      "case": "classical",
+      "seed": 149,
+      "classic_ns": 5075080,
+      "old_ns": 3657980,
+      "new_ns": 3323436,
+      "prior_best_ns": 3965649,
+      "new_speedup": 1.5270581410323532
+    },
+    {
+      "case": "shared",
+      "seed": 83,
+      "best_simple_ns": 4951547,
+      "old_ns": 5149728,
+      "new_ns": 4966106,
+      "stopping": "stationary",
+      "new_speedup": 0.9970683267735324
+    },
+    {
+      "case": "shared",
+      "seed": 97,
+      "best_simple_ns": 4922615,
+      "old_ns": 4935758,
+      "new_ns": 4755028,
+      "stopping": "stationary",
+      "new_speedup": 1.035244166806168
+    },
+    {
+      "case": "shared",
+      "seed": 109,
+      "best_simple_ns": 5038506,
+      "old_ns": 5205635,
+      "new_ns": 5205635,
+      "stopping": "stationary",
+      "new_speedup": 0.9678945988337638
+    },
+    {
+      "case": "small",
+      "seed": 83,
+      "best_simple_ns": 1366213,
+      "old_ns": 1330820,
+      "new_ns": 1326301,
+      "stopping": "author_stopped",
+      "new_speedup": 1.030092716510053
+    },
+    {
+      "case": "small",
+      "seed": 97,
+      "best_simple_ns": 1398818,
+      "old_ns": 1319587,
+      "new_ns": 1304817,
+      "stopping": "stationary",
+      "new_speedup": 1.0720415199985898
+    },
+    {
+      "case": "small",
+      "seed": 109,
+      "best_simple_ns": 1398537,
+      "old_ns": 1318916,
+      "new_ns": 1322689,
+      "stopping": "stationary",
+      "new_speedup": 1.0573437898100007
+    },
+    {
+      "case": "balanced",
+      "seed": 83,
+      "best_simple_ns": 3092612,
+      "old_ns": 3038854,
+      "new_ns": 2984572,
+      "stopping": "stationary",
+      "new_speedup": 1.0361994952710136
+    }
+  ],
+  "scores": [
+    {
+      "seed": 83,
+      "method": "initial",
+      "isolated_sum_us": 2926.71265,
+      "phi_us": 4157.8655303000005,
+      "dependency_us": 1377.6469741000035
+    },
+    {
+      "seed": 83,
+      "method": "classical",
+      "isolated_sum_us": 1639.814881,
+      "phi_us": 3523.0824606000024,
+      "dependency_us": 1388.8408364000022
+    },
+    {
+      "seed": 83,
+      "method": "old_joint",
+      "isolated_sum_us": 2535.62178,
+      "phi_us": 2723.9650399999996,
+      "dependency_us": 1524.8517233000027
+    },
+    {
+      "seed": 83,
+      "method": "leximax",
+      "isolated_sum_us": 2533.5087,
+      "phi_us": 2723.965039999999,
+      "dependency_us": 1181.4238429999996
+    },
+    {
+      "seed": 97,
+      "method": "initial",
+      "isolated_sum_us": 3098.3615489999997,
+      "phi_us": 4244.422768300001,
+      "dependency_us": 1377.1349267000014
+    },
+    {
+      "seed": 97,
+      "method": "classical",
+      "isolated_sum_us": 1620.890301,
+      "phi_us": 3552.665021199999,
+      "dependency_us": 1387.681625000001
+    },
+    {
+      "seed": 97,
+      "method": "old_joint",
+      "isolated_sum_us": 2602.58104,
+      "phi_us": 2713.1582799999996,
+      "dependency_us": 1501.0140866000029
+    },
+    {
+      "seed": 97,
+      "method": "leximax",
+      "isolated_sum_us": 2607.11228,
+      "phi_us": 2713.1582800000006,
+      "dependency_us": 1223.2918731999998
+    },
+    {
+      "seed": 109,
+      "method": "initial",
+      "isolated_sum_us": 2920.458016,
+      "phi_us": 4270.801855500001,
+      "dependency_us": 1385.8266794000033
+    },
+    {
+      "seed": 109,
+      "method": "classical",
+      "isolated_sum_us": 1649.8712449999998,
+      "phi_us": 3671.756145099998,
+      "dependency_us": 1369.3297535000008
+    },
+    {
+      "seed": 109,
+      "method": "old_joint",
+      "isolated_sum_us": 2547.11746,
+      "phi_us": 2745.81186,
+      "dependency_us": 1511.246590200003
+    },
+    {
+      "seed": 109,
+      "method": "leximax",
+      "isolated_sum_us": 2541.2920599999998,
+      "phi_us": 2745.8118600000007,
+      "dependency_us": 1224.2949949000003
+    },
+    {
+      "seed": 131,
+      "method": "initial",
+      "isolated_sum_us": 2986.544965,
+      "phi_us": 4110.822785200003,
+      "dependency_us": 1349.6677519999994
+    },
+    {
+      "seed": 131,
+      "method": "classical",
+      "isolated_sum_us": 1662.607491,
+      "phi_us": 3452.9018308000013,
+      "dependency_us": 1383.5262350000035
+    },
+    {
+      "seed": 131,
+      "method": "old_joint",
+      "isolated_sum_us": 2584.78556,
+      "phi_us": 2711.9140599999996,
+      "dependency_us": 1488.805374200004
+    },
+    {
+      "seed": 131,
+      "method": "leximax",
+      "isolated_sum_us": 2578.80688,
+      "phi_us": 2711.9140600000014,
+      "dependency_us": 1216.1321758000017
+    },
+    {
+      "seed": 149,
+      "method": "initial",
+      "isolated_sum_us": 2964.208403,
+      "phi_us": 4346.083183100002,
+      "dependency_us": 1386.8846693000041
+    },
+    {
+      "seed": 149,
+      "method": "classical",
+      "isolated_sum_us": 1694.8900509999999,
+      "phi_us": 3741.0684114000005,
+      "dependency_us": 1430.2487510000026
+    },
+    {
+      "seed": 149,
+      "method": "old_joint",
+      "isolated_sum_us": 2659.91896,
+      "phi_us": 2992.3083800000013,
+      "dependency_us": 1545.0940704000025
+    },
+    {
+      "seed": 149,
+      "method": "leximax",
+      "isolated_sum_us": 2649.48676,
+      "phi_us": 2992.3083799999986,
+      "dependency_us": 1191.4269095
+    }
+  ],
+  "aggregate": {
+    "classical": {
+      "registered": 5,
+      "complete": 5,
+      "control": {
+        "speedup_geomean": 1.4503943506589372,
+        "speedup_min": 1.288101305087489,
+        "speedup_max": 1.7191099989621652,
+        "wins": 5,
+        "ties": 0,
+        "losses": 0
+      },
+      "scalar_joint": {
+        "speedup_geomean": 1.0650046082539186,
+        "speedup_min": 1.0156695183639088,
+        "speedup_max": 1.1006620858653513,
+        "wins": 5,
+        "ties": 0,
+        "losses": 0
+      },
+      "speedup_geomean": 1.4503943506589372
+    },
+    "shared": {
+      "registered": 3,
+      "complete": 3,
+      "control": {
+        "speedup_geomean": 0.9996897970290229,
+        "speedup_min": 0.9678945988337638,
+        "speedup_max": 1.035244166806168,
+        "wins": 1,
+        "ties": 0,
+        "losses": 2
+      },
+      "scalar_joint": {
+        "speedup_geomean": 1.0248406936587886,
+        "speedup_min": 1.0,
+        "speedup_max": 1.0380081883850105,
+        "wins": 2,
+        "ties": 1,
+        "losses": 0
+      },
+      "speedup_geomean": 0.9996897970290229
+    },
+    "small": {
+      "registered": 3,
+      "complete": 3,
+      "early_stopped": 1,
+      "control": {
+        "speedup_geomean": 1.05301537831382,
+        "speedup_min": 1.030092716510053,
+        "speedup_max": 1.0720415199985898,
+        "wins": 3,
+        "ties": 0,
+        "losses": 0
+      },
+      "scalar_joint": {
+        "speedup_geomean": 1.0039413595792344,
+        "speedup_min": 0.9971474776005547,
+        "speedup_max": 1.0113195950083422,
+        "wins": 2,
+        "ties": 0,
+        "losses": 1
+      },
+      "speedup_geomean": 1.05301537831382
+    },
+    "balanced": {
+      "registered": 1,
+      "complete": 1,
+      "control": {
+        "speedup_geomean": 1.0361994952710136,
+        "speedup_min": 1.0361994952710136,
+        "speedup_max": 1.0361994952710136,
+        "wins": 1,
+        "ties": 0,
+        "losses": 0
+      },
+      "scalar_joint": {
+        "speedup_geomean": 1.0181875324167082,
+        "speedup_min": 1.0181875324167082,
+        "speedup_max": 1.0181875324167082,
+        "wins": 1,
+        "ties": 0,
+        "losses": 0
+      },
+      "speedup_geomean": 1.0361994952710136
+    }
+  },
+  "retry_receipt": {
+    "reason": "Author-authorized rerun of two terminal interrupted conditions; not result-driven seed replacement.",
+    "authorization": "\u6309\u539f\u914d\u7f6e\u91cd\u8dd1\u4e24\u9879\uff08\u63a8\u8350\uff09",
+    "protocol": "results/supplement-protocol-20261118.json",
+    "preserve_originals": true,
+    "strategy": "Full original condition in a fresh directory, including all seven controls and both complete optimization phases. No partial optimizer state reused.",
+    "attempts": [
+      {
+        "case": "small",
+        "seed": 83,
+        "previous": "results/supplement-small-s83-01",
+        "current": "results/supplement-small-s83-02",
+        "prior_exit_code": 143
+      },
+      {
+        "case": "shared",
+        "seed": 97,
+        "previous": "results/supplement-shared-s97-01",
+        "current": "results/supplement-shared-s97-02",
+        "prior_exit_code": 143
+      }
+    ],
+    "selection_rule": "The authorized attempt is the current condition record regardless of outcome; never select the faster attempt. One condition remains one input.",
+    "timing": "Report the new complete-attempt planning time separately from failed-attempt time; no end-to-end online claim."
+  },
+  "stop_receipt": {
+    "authorization": "\u90a3\u4e48\u8fd9\u6b21\u7684\u8865\u6d4b\u7ed3\u679c\u6211\u5efa\u8bae\u5230\u6b64\u7ed3\u675f\u5982\u4f55\uff1f\u4ee5\u5f53\u524d\u7684\u7ed3\u679c\u4f5c\u4e3a\u5b9e\u9645\u7ed3\u679c\u3002",
+    "case": "small",
+    "seed": 83,
+    "source": "results/supplement-small-s83-02",
+    "output": "results/supplement-small-s83-stop-01",
+    "pid": 409394,
+    "observed_exit_code": 143,
+    "stop_reason": "Author requested ending the supplementary search and using the current result.",
+    "interpretation": "Retain the last atomically saved legal cover without applying its pending move. Run one network replay of that cover. Label it author-stopped, not stationary. Preserve all prior artifacts and do not select among checkpoint outcomes.",
+    "original_protocol": "results/supplement-protocol-20261118.json",
+    "amendment": "Only small seed 83 may contribute an explicitly early-stopped result; other conditions and the original protocol remain unchanged. Mixed stopping rules must be disclosed in any aggregate."
+  }
+}

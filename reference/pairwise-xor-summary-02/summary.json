@@ -1,0 +1,100 @@
+{
+  "rows": [
+    {
+      "seed": 83,
+      "new_ns": 3085569,
+      "old_ns": 3291316,
+      "best5_ns": 3816640,
+      "best7_ns": 3816640,
+      "pairwise-xor": 4301916,
+      "pairwise-xor-server": 4178672
+    },
+    {
+      "seed": 97,
+      "new_ns": 3172146,
+      "old_ns": 3221852,
+      "best5_ns": 3691235,
+      "best7_ns": 3691235,
+      "pairwise-xor": 4666669,
+      "pairwise-xor-server": 4028577
+    },
+    {
+      "seed": 109,
+      "new_ns": 3121884,
+      "old_ns": 3384050,
+      "best5_ns": 3740350,
+      "best7_ns": 3740350,
+      "pairwise-xor": 4472980,
+      "pairwise-xor-server": 4375590
+    },
+    {
+      "seed": 131,
+      "new_ns": 3107761,
+      "old_ns": 3294157,
+      "best5_ns": 3695862,
+      "best7_ns": 3695862,
+      "pairwise-xor": 4717339,
+      "pairwise-xor-server": 4022764
+    },
+    {
+      "seed": 149,
+      "new_ns": 3323436,
+      "old_ns": 3657980,
+      "best5_ns": 3965649,
+      "best7_ns": 3965649,
+      "pairwise-xor": 4939263,
+      "pairwise-xor-server": 4314029
+    }
+  ],
+  "speedup_geomean": {
+    "old_ns": 1.0650046082539186,
+    "best5_ns": 1.1959995216781112,
+    "best7_ns": 1.1959995216781112,
+    "pairwise-xor": 1.4598122337298625,
+    "pairwise-xor-server": 1.3228140917307742
+  },
+  "workload_characteristics": [
+    {
+      "seed": 83,
+      "total_MiB": 512.0,
+      "min_send_MiB": 4.0,
+      "max_send_MiB": 4.0,
+      "max_receive_over_mean": 1.862478256225586,
+      "second_resource_over_first": 0.9604305788006707
+    },
+    {
+      "seed": 97,
+      "total_MiB": 512.0,
+      "min_send_MiB": 4.0,
+      "max_send_MiB": 4.0,
+      "max_receive_over_mean": 2.0521018505096436,
+      "second_resource_over_first": 0.9833773354350706
+    },
+    {
+      "seed": 109,
+      "total_MiB": 512.0,
+      "min_send_MiB": 4.0,
+      "max_send_MiB": 4.0,
+      "max_receive_over_mean": 1.871783971786499,
+      "second_resource_over_first": 0.9779851996123289
+    },
+    {
+      "seed": 131,
+      "total_MiB": 512.0,
+      "min_send_MiB": 4.0,
+      "max_send_MiB": 4.0,
+      "max_receive_over_mean": 1.6901240348815918,
+      "second_resource_over_first": 0.9757970722715276
+    },
+    {
+      "seed": 149,
+      "total_MiB": 512.0,
+      "min_send_MiB": 4.0,
+      "max_send_MiB": 4.0,
+      "max_receive_over_mean": 2.1120171546936035,
+      "second_resource_over_first": 0.934117351902079
+    }
+  ],
+  "audit": "Ten exact paired inputs, configs, backend fingerprints, XOR orders, and event completions checked.",
+  "scope": "Same five frozen algorithm-validation inputs; not new independent seeds."
+}

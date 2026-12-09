@@ -1,0 +1,13 @@
+{
+  "scale":"128", "topology":"tree", "engine":"graph", "slots":4, "pool_mode":"shared",
+  "planning_timeout_s":1800, "network_timeout_s":120, "max_scans":4000,
+  "methods":["spreadout","large-first","coordinated","four-slot"],
+  "cells":[
+    {"seed":181,"load":"mixed","shared_percent":0,"kib_per_rank":1024},
+    {"seed":181,"load":"mixed","shared_percent":25,"kib_per_rank":1024},
+    {"seed":181,"load":"mixed","shared_percent":100,"kib_per_rank":1024},
+    {"seed":181,"load":"mixed","shared_percent":0,"kib_per_rank":4096},
+    {"seed":181,"load":"mixed","shared_percent":25,"kib_per_rank":4096},
+    {"seed":181,"load":"mixed","shared_percent":100,"kib_per_rank":4096}
+  ]
+}

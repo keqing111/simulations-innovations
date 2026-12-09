@@ -1,0 +1,10 @@
+{
+  "status": "candidate-rule-frozen-not-adopted",
+  "observed_unix_before_freeze": 1795372954.3818624,
+  "observed_rows": 70,
+  "observed_seeds": [83],
+  "rule": "C=1 uses leximax; C>1 uses cover-joint; no outcome-based substitution",
+  "source": "revision_20261123/refinement_gate.py",
+  "source_sha256": "bfe504a713a6b6fad057037972a1d8ef152bd0172d1d3b329e1aaeb0bfef1fef",
+  "validation": "Existing approved matrix, four remaining seeds for multi-slot prospective validation; the demand matrices and some C=1 outcomes were previously known."
+}

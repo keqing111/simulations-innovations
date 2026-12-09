@@ -1,0 +1,2807 @@
+[
+  {
+    "name": "Original joint",
+    "path": "results/cover-128-tree-zipf31-4m-joint-01/final",
+    "delivery_ns": 3333535,
+    "phi_us": 2793.4316999999996,
+    "dependency_us": 1520.7319930000046,
+    "resource": {
+      "src": 150,
+      "dst": 148,
+      "gbps": 400.0,
+      "payload_bytes": 139671585,
+      "required_bytes": 139671585,
+      "busy_ns": 2809738,
+      "first_ns": 7578,
+      "last_ns": 3326949,
+      "internal_nonpayload_ns": 509633,
+      "payload_service_bound_ns": 2793431.7
+    },
+    "queue": {
+      "edge": [
+        150,
+        148
+      ],
+      "internal_nonpayload_ns": 509633,
+      "nonpayload_wire_service_ns": 25097,
+      "tx_idle_queue_positive_ns": 0,
+      "tx_idle_queue_empty_ns": 484536,
+      "tx_idle_queue_unknown_ns": 0,
+      "queue_observations": 66381,
+      "note": "Observed port state; queued does not imply eligible, empty does not imply avoidable."
+    },
+    "observed_chain": {
+      "delivery_ns": 3333535,
+      "transfer_ns": 2073105,
+      "ack_gate_ns": 620654,
+      "credit_gate_ns": 639776,
+      "chain": [
+        {
+          "id": 149,
+          "previous": 127,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 5601
+        },
+        {
+          "id": 127,
+          "previous": 134,
+          "gate": "ack",
+          "gate_ns": 10990,
+          "transfer_ns": 66644
+        },
+        {
+          "id": 134,
+          "previous": 4636,
+          "gate": "credit",
+          "gate_ns": 7292,
+          "transfer_ns": 10203
+        },
+        {
+          "id": 4636,
+          "previous": 4663,
+          "gate": "ack",
+          "gate_ns": 7191,
+          "transfer_ns": 5432
+        },
+        {
+          "id": 4663,
+          "previous": 5644,
+          "gate": "credit",
+          "gate_ns": 6183,
+          "transfer_ns": 10678
+        },
+        {
+          "id": 5644,
+          "previous": 5598,
+          "gate": "ack",
+          "gate_ns": 13625,
+          "transfer_ns": 9888
+        },
+        {
+          "id": 5598,
+          "previous": 15665,
+          "gate": "credit",
+          "gate_ns": 15824,
+          "transfer_ns": 7858
+        },
+        {
+          "id": 15665,
+          "previous": 7665,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 2536
+        },
+        {
+          "id": 7665,
+          "previous": 7620,
+          "gate": "ack",
+          "gate_ns": 19269,
+          "transfer_ns": 5838
+        },
+        {
+          "id": 7620,
+          "previous": 13778,
+          "gate": "credit",
+          "gate_ns": 12832,
+          "transfer_ns": 80500
+        },
+        {
+          "id": 13778,
+          "previous": 8647,
+          "gate": "credit",
+          "gate_ns": 200,
+          "transfer_ns": 236
+        },
+        {
+          "id": 8647,
+          "previous": 8687,
+          "gate": "ack",
+          "gate_ns": 11607,
+          "transfer_ns": 6123
+        },
+        {
+          "id": 8687,
+          "previous": 6897,
+          "gate": "credit",
+          "gate_ns": 5837,
+          "transfer_ns": 3675
+        },
+        {
+          "id": 6897,
+          "previous": 6858,
+          "gate": "ack",
+          "gate_ns": 5408,
+          "transfer_ns": 14438
+        },
+        {
+          "id": 6858,
+          "previous": 6910,
+          "gate": "ack",
+          "gate_ns": 200,
+          "transfer_ns": 64948
+        },
+        {
+          "id": 6910,
+          "previous": 6931,
+          "gate": "ack",
+          "gate_ns": 18060,
+          "transfer_ns": 241
+        },
+        {
+          "id": 6931,
+          "previous": 6876,
+          "gate": "ack",
+          "gate_ns": 26543,
+          "transfer_ns": 11804
+        },
+        {
+          "id": 6876,
+          "previous": 1165,
+          "gate": "credit",
+          "gate_ns": 17081,
+          "transfer_ns": 6178
+        },
+        {
+          "id": 1165,
+          "previous": 1143,
+          "gate": "ack",
+          "gate_ns": 7874,
+          "transfer_ns": 6068
+        },
+        {
+          "id": 1143,
+          "previous": 1153,
+          "gate": "ack",
+          "gate_ns": 8222,
+          "transfer_ns": 75032
+        },
+        {
+          "id": 1153,
+          "previous": 8404,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 4950
+        },
+        {
+          "id": 8404,
+          "previous": 11618,
+          "gate": "credit",
+          "gate_ns": 15564,
+          "transfer_ns": 11596
+        },
+        {
+          "id": 11618,
+          "previous": 11656,
+          "gate": "ack",
+          "gate_ns": 8633,
+          "transfer_ns": 7633
+        },
+        {
+          "id": 11656,
+          "previous": 11653,
+          "gate": "ack",
+          "gate_ns": 21267,
+          "transfer_ns": 8463
+        },
+        {
+          "id": 11653,
+          "previous": 12581,
+          "gate": "credit",
+          "gate_ns": 4405,
+          "transfer_ns": 6041
+        },
+        {
+          "id": 12581,
+          "previous": 12672,
+          "gate": "ack",
+          "gate_ns": 9747,
+          "transfer_ns": 11731
+        },
+        {
+          "id": 12672,
+          "previous": 12616,
+          "gate": "ack",
+          "gate_ns": 10341,
+          "transfer_ns": 6039
+        },
+        {
+          "id": 12616,
+          "previous": 12573,
+          "gate": "ack",
+          "gate_ns": 4723,
+          "transfer_ns": 14018
+        },
+        {
+          "id": 12573,
+          "previous": 16066,
+          "gate": "credit",
+          "gate_ns": 19252,
+          "transfer_ns": 75741
+        },
+        {
+          "id": 16066,
+          "previous": 16015,
+          "gate": "ack",
+          "gate_ns": 10735,
+          "transfer_ns": 12293
+        },
+        {
+          "id": 16015,
+          "previous": 9490,
+          "gate": "credit",
+          "gate_ns": 16034,
+          "transfer_ns": 19630
+        },
+        {
+          "id": 9490,
+          "previous": 1927,
+          "gate": "credit",
+          "gate_ns": 27314,
+          "transfer_ns": 11860
+        },
+        {
+          "id": 1927,
+          "previous": 1942,
+          "gate": "ack",
+          "gate_ns": 10921,
+          "transfer_ns": 6712
+        },
+        {
+          "id": 1942,
+          "previous": 1923,
+          "gate": "ack",
+          "gate_ns": 5682,
+          "transfer_ns": 10281
+        },
+        {
+          "id": 1923,
+          "previous": 1939,
+          "gate": "ack",
+          "gate_ns": 3444,
+          "transfer_ns": 8009
+        },
+        {
+          "id": 1939,
+          "previous": 1905,
+          "gate": "ack",
+          "gate_ns": 7604,
+          "transfer_ns": 4052
+        },
+        {
+          "id": 1905,
+          "previous": 1988,
+          "gate": "ack",
+          "gate_ns": 4403,
+          "transfer_ns": 61895
+        },
+        {
+          "id": 1988,
+          "previous": 3027,
+          "gate": "credit",
+          "gate_ns": 4803,
+          "transfer_ns": 7267
+        },
+        {
+          "id": 3027,
+          "previous": 4051,
+          "gate": "credit",
+          "gate_ns": 4748,
+          "transfer_ns": 7097
+        },
+        {
+          "id": 4051,
+          "previous": 450,
+          "gate": "credit",
+          "gate_ns": 8801,
+          "transfer_ns": 5174
+        },
+        {
+          "id": 450,
+          "previous": 6065,
+          "gate": "credit",
+          "gate_ns": 10417,
+          "transfer_ns": 5056
+        },
+        {
+          "id": 6065,
+          "previous": 5974,
+          "gate": "ack",
+          "gate_ns": 12082,
+          "transfer_ns": 12125
+        },
+        {
+          "id": 5974,
+          "previous": 7058,
+          "gate": "credit",
+          "gate_ns": 6370,
+          "transfer_ns": 19649
+        },
+        {
+          "id": 7058,
+          "previous": 5207,
+          "gate": "credit",
+          "gate_ns": 6997,
+          "transfer_ns": 5493
+        },
+        {
+          "id": 5207,
+          "previous": 14248,
+          "gate": "credit",
+          "gate_ns": 19059,
+          "transfer_ns": 78481
+        },
+        {
+          "id": 14248,
+          "previous": 14283,
+          "gate": "ack",
+          "gate_ns": 14576,
+          "transfer_ns": 6488
+        },
+        {
+          "id": 14283,
+          "previous": 14282,
+          "gate": "ack",
+          "gate_ns": 33451,
+          "transfer_ns": 1974
+        },
+        {
+          "id": 14282,
+          "previous": 9146,
+          "gate": "credit",
+          "gate_ns": 15192,
+          "transfer_ns": 10813
+        },
+        {
+          "id": 9146,
+          "previous": 9194,
+          "gate": "ack",
+          "gate_ns": 6811,
+          "transfer_ns": 16034
+        },
+        {
+          "id": 9194,
+          "previous": 9207,
+          "gate": "ack",
+          "gate_ns": 3003,
+          "transfer_ns": 11919
+        },
+        {
+          "id": 9207,
+          "previous": 802,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 5006
+        },
+        {
+          "id": 802,
+          "previous": 762,
+          "gate": "ack",
+          "gate_ns": 14017,
+          "transfer_ns": 8349
+        },
+        {
+          "id": 762,
+          "previous": 2748,
+          "gate": "credit",
+          "gate_ns": 9148,
+          "transfer_ns": 65457
+        },
+        {
+          "id": 2748,
+          "previous": 4085,
+          "gate": "credit",
+          "gate_ns": 4404,
+          "transfer_ns": 4942
+        },
+        {
+          "id": 4085,
+          "previous": 4143,
+          "gate": "ack",
+          "gate_ns": 10427,
+          "transfer_ns": 6874
+        },
+        {
+          "id": 4143,
+          "previous": 4078,
+          "gate": "ack",
+          "gate_ns": 4575,
+          "transfer_ns": 5327
+        },
+        {
+          "id": 4078,
+          "previous": 4124,
+          "gate": "ack",
+          "gate_ns": 7419,
+          "transfer_ns": 7313
+        },
+        {
+          "id": 4124,
+          "previous": 14924,
+          "gate": "credit",
+          "gate_ns": 5092,
+          "transfer_ns": 5661
+        },
+        {
+          "id": 14924,
+          "previous": 6097,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 3996
+        },
+        {
+          "id": 6097,
+          "previous": 6096,
+          "gate": "ack",
+          "gate_ns": 13709,
+          "transfer_ns": 39472
+        },
+        {
+          "id": 6096,
+          "previous": 3819,
+          "gate": "credit",
+          "gate_ns": 34523,
+          "transfer_ns": 83949
+        },
+        {
+          "id": 3819,
+          "previous": 3916,
+          "gate": "ack",
+          "gate_ns": 31101,
+          "transfer_ns": 17982
+        },
+        {
+          "id": 3916,
+          "previous": 6541,
+          "gate": "credit",
+          "gate_ns": 4698,
+          "transfer_ns": 4838
+        },
+        {
+          "id": 6541,
+          "previous": 5519,
+          "gate": "credit",
+          "gate_ns": 14462,
+          "transfer_ns": 6176
+        },
+        {
+          "id": 5519,
+          "previous": 5252,
+          "gate": "credit",
+          "gate_ns": 7502,
+          "transfer_ns": 5512
+        },
+        {
+          "id": 5252,
+          "previous": 4417,
+          "gate": "credit",
+          "gate_ns": 5589,
+          "transfer_ns": 18976
+        },
+        {
+          "id": 4417,
+          "previous": 1310,
+          "gate": "credit",
+          "gate_ns": 15719,
+          "transfer_ns": 5140
+        },
+        {
+          "id": 1310,
+          "previous": 12930,
+          "gate": "credit",
+          "gate_ns": 7098,
+          "transfer_ns": 5417
+        },
+        {
+          "id": 12930,
+          "previous": 12847,
+          "gate": "ack",
+          "gate_ns": 5833,
+          "transfer_ns": 1794
+        },
+        {
+          "id": 12847,
+          "previous": 13904,
+          "gate": "credit",
+          "gate_ns": 11469,
+          "transfer_ns": 15628
+        },
+        {
+          "id": 13904,
+          "previous": 13855,
+          "gate": "ack",
+          "gate_ns": 5803,
+          "transfer_ns": 14924
+        },
+        {
+          "id": 13855,
+          "previous": 13880,
+          "gate": "ack",
+          "gate_ns": 18193,
+          "transfer_ns": 8791
+        },
+        {
+          "id": 13880,
+          "previous": 14922,
+          "gate": "credit",
+          "gate_ns": 7265,
+          "transfer_ns": 7589
+        },
+        {
+          "id": 14922,
+          "previous": 14958,
+          "gate": "ack",
+          "gate_ns": 9083,
+          "transfer_ns": 5376
+        },
+        {
+          "id": 14958,
+          "previous": 14873,
+          "gate": "ack",
+          "gate_ns": 8295,
+          "transfer_ns": 4946
+        },
+        {
+          "id": 14873,
+          "previous": 15968,
+          "gate": "credit",
+          "gate_ns": 6309,
+          "transfer_ns": 7860
+        },
+        {
+          "id": 15968,
+          "previous": 15964,
+          "gate": "ack",
+          "gate_ns": 5588,
+          "transfer_ns": 14016
+        },
+        {
+          "id": 15964,
+          "previous": 15875,
+          "gate": "ack",
+          "gate_ns": 6972,
+          "transfer_ns": 5185
+        },
+        {
+          "id": 15875,
+          "previous": 15895,
+          "gate": "ack",
+          "gate_ns": 16841,
+          "transfer_ns": 59386
+        },
+        {
+          "id": 15895,
+          "previous": 6806,
+          "gate": "credit",
+          "gate_ns": 4959,
+          "transfer_ns": 21833
+        },
+        {
+          "id": 6806,
+          "previous": 6808,
+          "gate": "ack",
+          "gate_ns": 9894,
+          "transfer_ns": 1880
+        },
+        {
+          "id": 6808,
+          "previous": 13218,
+          "gate": "credit",
+          "gate_ns": 1734,
+          "transfer_ns": 17121
+        },
+        {
+          "id": 13218,
+          "previous": 11053,
+          "gate": "credit",
+          "gate_ns": 9679,
+          "transfer_ns": 17614
+        },
+        {
+          "id": 11053,
+          "previous": 9832,
+          "gate": "credit",
+          "gate_ns": 31549,
+          "transfer_ns": 12688
+        },
+        {
+          "id": 9832,
+          "previous": 953,
+          "gate": "credit",
+          "gate_ns": 7603,
+          "transfer_ns": 7168
+        },
+        {
+          "id": 953,
+          "previous": 11847,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 3566
+        },
+        {
+          "id": 11847,
+          "previous": 12951,
+          "gate": "credit",
+          "gate_ns": 4888,
+          "transfer_ns": 7514
+        },
+        {
+          "id": 12951,
+          "previous": 4354,
+          "gate": "credit",
+          "gate_ns": 10186,
+          "transfer_ns": 5964
+        },
+        {
+          "id": 4354,
+          "previous": 4359,
+          "gate": "ack",
+          "gate_ns": 4995,
+          "transfer_ns": 253
+        },
+        {
+          "id": 4359,
+          "previous": 5527,
+          "gate": "credit",
+          "gate_ns": 18313,
+          "transfer_ns": 5442
+        },
+        {
+          "id": 5527,
+          "previous": 6597,
+          "gate": "credit",
+          "gate_ns": 4556,
+          "transfer_ns": 11000
+        },
+        {
+          "id": 6597,
+          "previous": 6595,
+          "gate": "ack",
+          "gate_ns": 3399,
+          "transfer_ns": 22595
+        },
+        {
+          "id": 6595,
+          "previous": 6487,
+          "gate": "ack",
+          "gate_ns": 6402,
+          "transfer_ns": 6064
+        },
+        {
+          "id": 6487,
+          "previous": 6477,
+          "gate": "ack",
+          "gate_ns": 4405,
+          "transfer_ns": 30964
+        },
+        {
+          "id": 6477,
+          "previous": 3419,
+          "gate": "credit",
+          "gate_ns": 7295,
+          "transfer_ns": 84071
+        },
+        {
+          "id": 3419,
+          "previous": 15188,
+          "gate": "credit",
+          "gate_ns": 4580,
+          "transfer_ns": 10566
+        },
+        {
+          "id": 15188,
+          "previous": 15124,
+          "gate": "ack",
+          "gate_ns": 5015,
+          "transfer_ns": 1880
+        },
+        {
+          "id": 15124,
+          "previous": 5968,
+          "gate": "credit",
+          "gate_ns": 9993,
+          "transfer_ns": 11094
+        },
+        {
+          "id": 5968,
+          "previous": 5876,
+          "gate": "ack",
+          "gate_ns": 26125,
+          "transfer_ns": 3459
+        },
+        {
+          "id": 5876,
+          "previous": 5905,
+          "gate": "ack",
+          "gate_ns": 7228,
+          "transfer_ns": 5570
+        },
+        {
+          "id": 5905,
+          "previous": 5959,
+          "gate": "ack",
+          "gate_ns": 4577,
+          "transfer_ns": 27423
+        },
+        {
+          "id": 5959,
+          "previous": 5960,
+          "gate": "ack",
+          "gate_ns": 6470,
+          "transfer_ns": 12758
+        },
+        {
+          "id": 5960,
+          "previous": 5915,
+          "gate": "ack",
+          "gate_ns": 13447,
+          "transfer_ns": 6520
+        },
+        {
+          "id": 5915,
+          "previous": 13017,
+          "gate": "credit",
+          "gate_ns": 5544,
+          "transfer_ns": 11327
+        },
+        {
+          "id": 13017,
+          "previous": 2928,
+          "gate": "credit",
+          "gate_ns": 1729,
+          "transfer_ns": 1944
+        },
+        {
+          "id": 2928,
+          "previous": 4485,
+          "gate": "credit",
+          "gate_ns": 10525,
+          "transfer_ns": 24962
+        },
+        {
+          "id": 4485,
+          "previous": 9919,
+          "gate": "credit",
+          "gate_ns": 17236,
+          "transfer_ns": 7745
+        },
+        {
+          "id": 9919,
+          "previous": 9144,
+          "gate": "credit",
+          "gate_ns": 10728,
+          "transfer_ns": 4628
+        },
+        {
+          "id": 9144,
+          "previous": 12031,
+          "gate": "credit",
+          "gate_ns": 10552,
+          "transfer_ns": 55478
+        },
+        {
+          "id": 12031,
+          "previous": 12016,
+          "gate": "ack",
+          "gate_ns": 11387,
+          "transfer_ns": 3544
+        },
+        {
+          "id": 12016,
+          "previous": 11985,
+          "gate": "ack",
+          "gate_ns": 200,
+          "transfer_ns": 5355
+        },
+        {
+          "id": 11985,
+          "previous": 11944,
+          "gate": "ack",
+          "gate_ns": 5002,
+          "transfer_ns": 244
+        },
+        {
+          "id": 11944,
+          "previous": 8531,
+          "gate": "credit",
+          "gate_ns": 5027,
+          "transfer_ns": 12148
+        },
+        {
+          "id": 8531,
+          "previous": 8586,
+          "gate": "ack",
+          "gate_ns": 5522,
+          "transfer_ns": 12724
+        },
+        {
+          "id": 8586,
+          "previous": 9525,
+          "gate": "credit",
+          "gate_ns": 4405,
+          "transfer_ns": 5038
+        },
+        {
+          "id": 9525,
+          "previous": 9613,
+          "gate": "ack",
+          "gate_ns": 22426,
+          "transfer_ns": 62914
+        },
+        {
+          "id": 9613,
+          "previous": 3102,
+          "gate": "credit",
+          "gate_ns": 10437,
+          "transfer_ns": 3513
+        },
+        {
+          "id": 3102,
+          "previous": 5461,
+          "gate": "credit",
+          "gate_ns": 6175,
+          "transfer_ns": 12567
+        },
+        {
+          "id": 5461,
+          "previous": 5535,
+          "gate": "ack",
+          "gate_ns": 7883,
+          "transfer_ns": 81218
+        },
+        {
+          "id": 5535,
+          "previous": 5470,
+          "gate": "ack",
+          "gate_ns": 17605,
+          "transfer_ns": 3476
+        },
+        {
+          "id": 5470,
+          "previous": 6517,
+          "gate": "credit",
+          "gate_ns": 15172,
+          "transfer_ns": 6923
+        },
+        {
+          "id": 6517,
+          "previous": 7555,
+          "gate": "credit",
+          "gate_ns": 14135,
+          "transfer_ns": 5683
+        },
+        {
+          "id": 7555,
+          "previous": 13786,
+          "gate": "credit",
+          "gate_ns": 14666,
+          "transfer_ns": 5653
+        },
+        {
+          "id": 13786,
+          "previous": 2027,
+          "gate": "credit",
+          "gate_ns": 9120,
+          "transfer_ns": 3933
+        },
+        {
+          "id": 2027,
+          "previous": 10990,
+          "gate": "credit",
+          "gate_ns": 4747,
+          "transfer_ns": 6094
+        },
+        {
+          "id": 10990,
+          "previous": 5715,
+          "gate": "credit",
+          "gate_ns": 8722,
+          "transfer_ns": 5144
+        },
+        {
+          "id": 5715,
+          "previous": null,
+          "gate": "credit",
+          "gate_ns": 4419,
+          "transfer_ns": 87526
+        }
+      ]
+    },
+    "completion_accounting": {
+      "first_payload_ns": 7578,
+      "payload_service_ns": 2809738,
+      "internal_nonpayload_ns": 509633,
+      "tail_after_port_ns": 6586
+    }
+  },
+  {
+    "name": "Dependency only",
+    "path": "results/tree-dependency128-4m-01/tree-zipf-s31-4096k-cover-dependency",
+    "delivery_ns": 3787583,
+    "phi_us": 4241.523960000001,
+    "dependency_us": 1191.761972199999,
+    "resource": {
+      "src": 150,
+      "dst": 148,
+      "gbps": 400.0,
+      "payload_bytes": 139671585,
+      "required_bytes": 139671585,
+      "busy_ns": 2809738,
+      "first_ns": 7390,
+      "last_ns": 3778903,
+      "internal_nonpayload_ns": 961775,
+      "payload_service_bound_ns": 2793431.7
+    },
+    "queue": {
+      "edge": [
+        150,
+        148
+      ],
+      "internal_nonpayload_ns": 961775,
+      "nonpayload_wire_service_ns": 25102,
+      "tx_idle_queue_positive_ns": 0,
+      "tx_idle_queue_empty_ns": 936673,
+      "tx_idle_queue_unknown_ns": 0,
+      "queue_observations": 65873,
+      "note": "Observed port state; queued does not imply eligible, empty does not imply avoidable."
+    },
+    "observed_chain": {
+      "delivery_ns": 3787583,
+      "transfer_ns": 2595062,
+      "ack_gate_ns": 562375,
+      "credit_gate_ns": 630146,
+      "chain": [
+        {
+          "id": 16232,
+          "previous": 16182,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 1794
+        },
+        {
+          "id": 16182,
+          "previous": 16167,
+          "gate": "ack",
+          "gate_ns": 4660,
+          "transfer_ns": 5345
+        },
+        {
+          "id": 16167,
+          "previous": 16141,
+          "gate": "ack",
+          "gate_ns": 3003,
+          "transfer_ns": 5762
+        },
+        {
+          "id": 16141,
+          "previous": 16204,
+          "gate": "ack",
+          "gate_ns": 3088,
+          "transfer_ns": 4635
+        },
+        {
+          "id": 16204,
+          "previous": 0,
+          "gate": "credit",
+          "gate_ns": 3357,
+          "transfer_ns": 3682
+        },
+        {
+          "id": 0,
+          "previous": 1063,
+          "gate": "credit",
+          "gate_ns": 18323,
+          "transfer_ns": 151959
+        },
+        {
+          "id": 1063,
+          "previous": 1838,
+          "gate": "credit",
+          "gate_ns": 13978,
+          "transfer_ns": 12481
+        },
+        {
+          "id": 1838,
+          "previous": 7921,
+          "gate": "credit",
+          "gate_ns": 27884,
+          "transfer_ns": 13282
+        },
+        {
+          "id": 7921,
+          "previous": 7972,
+          "gate": "ack",
+          "gate_ns": 35981,
+          "transfer_ns": 5367
+        },
+        {
+          "id": 7972,
+          "previous": 7945,
+          "gate": "ack",
+          "gate_ns": 45477,
+          "transfer_ns": 5132
+        },
+        {
+          "id": 7945,
+          "previous": 9422,
+          "gate": "credit",
+          "gate_ns": 24944,
+          "transfer_ns": 13931
+        },
+        {
+          "id": 9422,
+          "previous": 9989,
+          "gate": "credit",
+          "gate_ns": 8425,
+          "transfer_ns": 9576
+        },
+        {
+          "id": 9989,
+          "previous": 11006,
+          "gate": "credit",
+          "gate_ns": 6650,
+          "transfer_ns": 3526
+        },
+        {
+          "id": 11006,
+          "previous": 11038,
+          "gate": "ack",
+          "gate_ns": 1751,
+          "transfer_ns": 3440
+        },
+        {
+          "id": 11038,
+          "previous": 11989,
+          "gate": "credit",
+          "gate_ns": 2051,
+          "transfer_ns": 1966
+        },
+        {
+          "id": 11989,
+          "previous": 11938,
+          "gate": "ack",
+          "gate_ns": 3036,
+          "transfer_ns": 242
+        },
+        {
+          "id": 11938,
+          "previous": 15825,
+          "gate": "credit",
+          "gate_ns": 7654,
+          "transfer_ns": 58302
+        },
+        {
+          "id": 15825,
+          "previous": 16192,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 1980
+        },
+        {
+          "id": 16192,
+          "previous": 4169,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 1944
+        },
+        {
+          "id": 4169,
+          "previous": 4081,
+          "gate": "ack",
+          "gate_ns": 5740,
+          "transfer_ns": 9259
+        },
+        {
+          "id": 4081,
+          "previous": 5451,
+          "gate": "credit",
+          "gate_ns": 8166,
+          "transfer_ns": 7437
+        },
+        {
+          "id": 5451,
+          "previous": 5425,
+          "gate": "ack",
+          "gate_ns": 4858,
+          "transfer_ns": 17823
+        },
+        {
+          "id": 5425,
+          "previous": 5363,
+          "gate": "ack",
+          "gate_ns": 4719,
+          "transfer_ns": 30138
+        },
+        {
+          "id": 5363,
+          "previous": 5366,
+          "gate": "ack",
+          "gate_ns": 3003,
+          "transfer_ns": 16523
+        },
+        {
+          "id": 5366,
+          "previous": 12781,
+          "gate": "credit",
+          "gate_ns": 3095,
+          "transfer_ns": 20376
+        },
+        {
+          "id": 12781,
+          "previous": 12766,
+          "gate": "ack",
+          "gate_ns": 11698,
+          "transfer_ns": 5102
+        },
+        {
+          "id": 12766,
+          "previous": 14732,
+          "gate": "credit",
+          "gate_ns": 16520,
+          "transfer_ns": 5166
+        },
+        {
+          "id": 14732,
+          "previous": 4495,
+          "gate": "credit",
+          "gate_ns": 11387,
+          "transfer_ns": 173913
+        },
+        {
+          "id": 4495,
+          "previous": 5523,
+          "gate": "credit",
+          "gate_ns": 3217,
+          "transfer_ns": 4376
+        },
+        {
+          "id": 5523,
+          "previous": 1414,
+          "gate": "credit",
+          "gate_ns": 3353,
+          "transfer_ns": 10684
+        },
+        {
+          "id": 1414,
+          "previous": 2719,
+          "gate": "credit",
+          "gate_ns": 2346,
+          "transfer_ns": 6188
+        },
+        {
+          "id": 2719,
+          "previous": 694,
+          "gate": "credit",
+          "gate_ns": 200,
+          "transfer_ns": 241
+        },
+        {
+          "id": 694,
+          "previous": 643,
+          "gate": "ack",
+          "gate_ns": 4405,
+          "transfer_ns": 7791
+        },
+        {
+          "id": 643,
+          "previous": 8422,
+          "gate": "credit",
+          "gate_ns": 6093,
+          "transfer_ns": 28672
+        },
+        {
+          "id": 8422,
+          "previous": 8504,
+          "gate": "ack",
+          "gate_ns": 8547,
+          "transfer_ns": 3844
+        },
+        {
+          "id": 8504,
+          "previous": 9394,
+          "gate": "credit",
+          "gate_ns": 24834,
+          "transfer_ns": 4770
+        },
+        {
+          "id": 9394,
+          "previous": 10516,
+          "gate": "credit",
+          "gate_ns": 29746,
+          "transfer_ns": 6954
+        },
+        {
+          "id": 10516,
+          "previous": 11521,
+          "gate": "credit",
+          "gate_ns": 14378,
+          "transfer_ns": 8416
+        },
+        {
+          "id": 11521,
+          "previous": 12477,
+          "gate": "credit",
+          "gate_ns": 15147,
+          "transfer_ns": 5978
+        },
+        {
+          "id": 12477,
+          "previous": 13528,
+          "gate": "credit",
+          "gate_ns": 4647,
+          "transfer_ns": 8760
+        },
+        {
+          "id": 13528,
+          "previous": 14494,
+          "gate": "credit",
+          "gate_ns": 6115,
+          "transfer_ns": 32894
+        },
+        {
+          "id": 14494,
+          "previous": 14586,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 31971
+        },
+        {
+          "id": 14586,
+          "previous": 14588,
+          "gate": "ack",
+          "gate_ns": 9963,
+          "transfer_ns": 27796
+        },
+        {
+          "id": 14588,
+          "previous": 15494,
+          "gate": "credit",
+          "gate_ns": 9989,
+          "transfer_ns": 12724
+        },
+        {
+          "id": 15494,
+          "previous": 945,
+          "gate": "credit",
+          "gate_ns": 7688,
+          "transfer_ns": 93626
+        },
+        {
+          "id": 945,
+          "previous": 2460,
+          "gate": "credit",
+          "gate_ns": 1602,
+          "transfer_ns": 1996
+        },
+        {
+          "id": 2460,
+          "previous": 1443,
+          "gate": "credit",
+          "gate_ns": 200,
+          "transfer_ns": 244
+        },
+        {
+          "id": 1443,
+          "previous": 1437,
+          "gate": "ack",
+          "gate_ns": 3003,
+          "transfer_ns": 2031
+        },
+        {
+          "id": 1437,
+          "previous": 7139,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 3927
+        },
+        {
+          "id": 7139,
+          "previous": 7207,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 2226
+        },
+        {
+          "id": 7207,
+          "previous": 7190,
+          "gate": "ack",
+          "gate_ns": 4606,
+          "transfer_ns": 1814
+        },
+        {
+          "id": 7190,
+          "previous": 13988,
+          "gate": "credit",
+          "gate_ns": 4551,
+          "transfer_ns": 5030
+        },
+        {
+          "id": 13988,
+          "previous": 14407,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 4826
+        },
+        {
+          "id": 14407,
+          "previous": 15468,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 8472
+        },
+        {
+          "id": 15468,
+          "previous": 360,
+          "gate": "credit",
+          "gate_ns": 4378,
+          "transfer_ns": 3331
+        },
+        {
+          "id": 360,
+          "previous": 1270,
+          "gate": "credit",
+          "gate_ns": 4831,
+          "transfer_ns": 4820
+        },
+        {
+          "id": 1270,
+          "previous": 1273,
+          "gate": "ack",
+          "gate_ns": 8037,
+          "transfer_ns": 329326
+        },
+        {
+          "id": 1273,
+          "previous": 1356,
+          "gate": "ack",
+          "gate_ns": 6357,
+          "transfer_ns": 36806
+        },
+        {
+          "id": 1356,
+          "previous": 15200,
+          "gate": "credit",
+          "gate_ns": 16943,
+          "transfer_ns": 3547
+        },
+        {
+          "id": 15200,
+          "previous": 963,
+          "gate": "credit",
+          "gate_ns": 18581,
+          "transfer_ns": 7516
+        },
+        {
+          "id": 963,
+          "previous": 8645,
+          "gate": "credit",
+          "gate_ns": 3517,
+          "transfer_ns": 12958
+        },
+        {
+          "id": 8645,
+          "previous": 8759,
+          "gate": "ack",
+          "gate_ns": 37978,
+          "transfer_ns": 28613
+        },
+        {
+          "id": 8759,
+          "previous": 8755,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 4846
+        },
+        {
+          "id": 8755,
+          "previous": 9764,
+          "gate": "credit",
+          "gate_ns": 1761,
+          "transfer_ns": 1762
+        },
+        {
+          "id": 9764,
+          "previous": 9735,
+          "gate": "ack",
+          "gate_ns": 4482,
+          "transfer_ns": 218
+        },
+        {
+          "id": 9735,
+          "previous": 9761,
+          "gate": "ack",
+          "gate_ns": 7269,
+          "transfer_ns": 5297
+        },
+        {
+          "id": 9761,
+          "previous": 10726,
+          "gate": "credit",
+          "gate_ns": 7410,
+          "transfer_ns": 4993
+        },
+        {
+          "id": 10726,
+          "previous": 10668,
+          "gate": "ack",
+          "gate_ns": 4418,
+          "transfer_ns": 14697
+        },
+        {
+          "id": 10668,
+          "previous": 10778,
+          "gate": "ack",
+          "gate_ns": 26347,
+          "transfer_ns": 104557
+        },
+        {
+          "id": 10778,
+          "previous": 10744,
+          "gate": "ack",
+          "gate_ns": 7700,
+          "transfer_ns": 24047
+        },
+        {
+          "id": 10744,
+          "previous": 10769,
+          "gate": "ack",
+          "gate_ns": 13183,
+          "transfer_ns": 33888
+        },
+        {
+          "id": 10769,
+          "previous": 14740,
+          "gate": "credit",
+          "gate_ns": 21303,
+          "transfer_ns": 6284
+        },
+        {
+          "id": 14740,
+          "previous": 14814,
+          "gate": "ack",
+          "gate_ns": 43428,
+          "transfer_ns": 7449
+        },
+        {
+          "id": 14814,
+          "previous": 15762,
+          "gate": "credit",
+          "gate_ns": 19082,
+          "transfer_ns": 8427
+        },
+        {
+          "id": 15762,
+          "previous": 15801,
+          "gate": "ack",
+          "gate_ns": 9268,
+          "transfer_ns": 7257
+        },
+        {
+          "id": 15801,
+          "previous": 15826,
+          "gate": "ack",
+          "gate_ns": 5509,
+          "transfer_ns": 5345
+        },
+        {
+          "id": 15826,
+          "previous": 8114,
+          "gate": "credit",
+          "gate_ns": 5133,
+          "transfer_ns": 6760
+        },
+        {
+          "id": 8114,
+          "previous": 8109,
+          "gate": "ack",
+          "gate_ns": 200,
+          "transfer_ns": 3573
+        },
+        {
+          "id": 8109,
+          "previous": 8072,
+          "gate": "ack",
+          "gate_ns": 7022,
+          "transfer_ns": 218
+        },
+        {
+          "id": 8072,
+          "previous": 11298,
+          "gate": "credit",
+          "gate_ns": 15846,
+          "transfer_ns": 5104
+        },
+        {
+          "id": 11298,
+          "previous": 11068,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 1758
+        },
+        {
+          "id": 11068,
+          "previous": 11093,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 3149
+        },
+        {
+          "id": 11093,
+          "previous": 11056,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 16901
+        },
+        {
+          "id": 11056,
+          "previous": 12082,
+          "gate": "credit",
+          "gate_ns": 7423,
+          "transfer_ns": 15184
+        },
+        {
+          "id": 12082,
+          "previous": 13132,
+          "gate": "credit",
+          "gate_ns": 20183,
+          "transfer_ns": 9735
+        },
+        {
+          "id": 13132,
+          "previous": 13109,
+          "gate": "ack",
+          "gate_ns": 37740,
+          "transfer_ns": 6147
+        },
+        {
+          "id": 13109,
+          "previous": 14201,
+          "gate": "credit",
+          "gate_ns": 8423,
+          "transfer_ns": 6795
+        },
+        {
+          "id": 14201,
+          "previous": 15113,
+          "gate": "credit",
+          "gate_ns": 19095,
+          "transfer_ns": 9811
+        },
+        {
+          "id": 15113,
+          "previous": 15946,
+          "gate": "credit",
+          "gate_ns": 12349,
+          "transfer_ns": 109245
+        },
+        {
+          "id": 15946,
+          "previous": 15975,
+          "gate": "ack",
+          "gate_ns": 10491,
+          "transfer_ns": 13052
+        },
+        {
+          "id": 15975,
+          "previous": 883,
+          "gate": "credit",
+          "gate_ns": 20528,
+          "transfer_ns": 16112
+        },
+        {
+          "id": 883,
+          "previous": 9123,
+          "gate": "credit",
+          "gate_ns": 10120,
+          "transfer_ns": 4530
+        },
+        {
+          "id": 9123,
+          "previous": 9111,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 8038
+        },
+        {
+          "id": 9111,
+          "previous": 9122,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 1816
+        },
+        {
+          "id": 9122,
+          "previous": 10095,
+          "gate": "credit",
+          "gate_ns": 1602,
+          "transfer_ns": 1788
+        },
+        {
+          "id": 10095,
+          "previous": 10033,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 236
+        },
+        {
+          "id": 10033,
+          "previous": 4845,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 26246
+        },
+        {
+          "id": 4845,
+          "previous": 14614,
+          "gate": "credit",
+          "gate_ns": 4405,
+          "transfer_ns": 5791
+        },
+        {
+          "id": 14614,
+          "previous": 14587,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 5557
+        },
+        {
+          "id": 14587,
+          "previous": 16169,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 3301
+        },
+        {
+          "id": 16169,
+          "previous": 16129,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 3746
+        },
+        {
+          "id": 16129,
+          "previous": 16250,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 311068
+        },
+        {
+          "id": 16250,
+          "previous": 5272,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 6432
+        },
+        {
+          "id": 5272,
+          "previous": 5262,
+          "gate": "ack",
+          "gate_ns": 45577,
+          "transfer_ns": 5858
+        },
+        {
+          "id": 5262,
+          "previous": 2381,
+          "gate": "credit",
+          "gate_ns": 38840,
+          "transfer_ns": 5578
+        },
+        {
+          "id": 2381,
+          "previous": 6627,
+          "gate": "credit",
+          "gate_ns": 6653,
+          "transfer_ns": 7370
+        },
+        {
+          "id": 6627,
+          "previous": 3954,
+          "gate": "credit",
+          "gate_ns": 4718,
+          "transfer_ns": 9193
+        },
+        {
+          "id": 3954,
+          "previous": 6305,
+          "gate": "credit",
+          "gate_ns": 4486,
+          "transfer_ns": 15380
+        },
+        {
+          "id": 6305,
+          "previous": 6249,
+          "gate": "ack",
+          "gate_ns": 4705,
+          "transfer_ns": 16546
+        },
+        {
+          "id": 6249,
+          "previous": 6328,
+          "gate": "ack",
+          "gate_ns": 2694,
+          "transfer_ns": 35278
+        },
+        {
+          "id": 6328,
+          "previous": 4293,
+          "gate": "credit",
+          "gate_ns": 2508,
+          "transfer_ns": 1788
+        },
+        {
+          "id": 4293,
+          "previous": 6646,
+          "gate": "credit",
+          "gate_ns": 1603,
+          "transfer_ns": 1796
+        },
+        {
+          "id": 6646,
+          "previous": 6629,
+          "gate": "ack",
+          "gate_ns": 3003,
+          "transfer_ns": 2060
+        },
+        {
+          "id": 6629,
+          "previous": 11751,
+          "gate": "credit",
+          "gate_ns": 3013,
+          "transfer_ns": 14360
+        },
+        {
+          "id": 11751,
+          "previous": 11653,
+          "gate": "credit",
+          "gate_ns": 4848,
+          "transfer_ns": 5310
+        },
+        {
+          "id": 11653,
+          "previous": 11557,
+          "gate": "ack",
+          "gate_ns": 7512,
+          "transfer_ns": 6256
+        },
+        {
+          "id": 11557,
+          "previous": 11591,
+          "gate": "ack",
+          "gate_ns": 11516,
+          "transfer_ns": 167557
+        },
+        {
+          "id": 11591,
+          "previous": 13923,
+          "gate": "credit",
+          "gate_ns": 9184,
+          "transfer_ns": 15143
+        },
+        {
+          "id": 13923,
+          "previous": 13929,
+          "gate": "ack",
+          "gate_ns": 4405,
+          "transfer_ns": 28791
+        },
+        {
+          "id": 13929,
+          "previous": 14373,
+          "gate": "credit",
+          "gate_ns": 13576,
+          "transfer_ns": 25557
+        },
+        {
+          "id": 14373,
+          "previous": 14388,
+          "gate": "ack",
+          "gate_ns": 5261,
+          "transfer_ns": 14987
+        },
+        {
+          "id": 14388,
+          "previous": 14386,
+          "gate": "ack",
+          "gate_ns": 14346,
+          "transfer_ns": 5729
+        },
+        {
+          "id": 14386,
+          "previous": 1953,
+          "gate": "credit",
+          "gate_ns": 6623,
+          "transfer_ns": 16461
+        },
+        {
+          "id": 1953,
+          "previous": 1963,
+          "gate": "ack",
+          "gate_ns": 28922,
+          "transfer_ns": 2018
+        },
+        {
+          "id": 1963,
+          "previous": 1943,
+          "gate": "ack",
+          "gate_ns": 5857,
+          "transfer_ns": 6711
+        },
+        {
+          "id": 1943,
+          "previous": 1914,
+          "gate": "ack",
+          "gate_ns": 9978,
+          "transfer_ns": 6318
+        },
+        {
+          "id": 1914,
+          "previous": null,
+          "gate": "credit",
+          "gate_ns": 1606,
+          "transfer_ns": 4606
+        }
+      ]
+    },
+    "completion_accounting": {
+      "first_payload_ns": 7390,
+      "payload_service_ns": 2809738,
+      "internal_nonpayload_ns": 961775,
+      "tail_after_port_ns": 8680
+    }
+  },
+  {
+    "name": "Lexicographic refinement",
+    "path": "results/tree-leximax128-4m-01/final",
+    "delivery_ns": 3167183,
+    "phi_us": 2793.4317,
+    "dependency_us": 1205.946884,
+    "resource": {
+      "src": 150,
+      "dst": 148,
+      "gbps": 400.0,
+      "payload_bytes": 139671585,
+      "required_bytes": 139671585,
+      "busy_ns": 2809738,
+      "first_ns": 6816,
+      "last_ns": 3158333,
+      "internal_nonpayload_ns": 341779,
+      "payload_service_bound_ns": 2793431.7
+    },
+    "queue": {
+      "edge": [
+        150,
+        148
+      ],
+      "internal_nonpayload_ns": 341779,
+      "nonpayload_wire_service_ns": 25043,
+      "tx_idle_queue_positive_ns": 0,
+      "tx_idle_queue_empty_ns": 316736,
+      "tx_idle_queue_unknown_ns": 0,
+      "queue_observations": 67333,
+      "note": "Observed port state; queued does not imply eligible, empty does not imply avoidable."
+    },
+    "observed_chain": {
+      "delivery_ns": 3167183,
+      "transfer_ns": 1739022,
+      "ack_gate_ns": 680951,
+      "credit_gate_ns": 747210,
+      "chain": [
+        {
+          "id": 9334,
+          "previous": 127,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 3576
+        },
+        {
+          "id": 127,
+          "previous": 14898,
+          "gate": "credit",
+          "gate_ns": 31986,
+          "transfer_ns": 78167
+        },
+        {
+          "id": 14898,
+          "previous": 2985,
+          "gate": "credit",
+          "gate_ns": 200,
+          "transfer_ns": 250
+        },
+        {
+          "id": 2985,
+          "previous": 3727,
+          "gate": "credit",
+          "gate_ns": 4529,
+          "transfer_ns": 11244
+        },
+        {
+          "id": 3727,
+          "previous": 6815,
+          "gate": "credit",
+          "gate_ns": 20561,
+          "transfer_ns": 12913
+        },
+        {
+          "id": 6815,
+          "previous": 6747,
+          "gate": "ack",
+          "gate_ns": 3551,
+          "transfer_ns": 11511
+        },
+        {
+          "id": 6747,
+          "previous": 3471,
+          "gate": "credit",
+          "gate_ns": 3004,
+          "transfer_ns": 15793
+        },
+        {
+          "id": 3471,
+          "previous": 3429,
+          "gate": "ack",
+          "gate_ns": 6555,
+          "transfer_ns": 2060
+        },
+        {
+          "id": 3429,
+          "previous": 2249,
+          "gate": "credit",
+          "gate_ns": 23786,
+          "transfer_ns": 72141
+        },
+        {
+          "id": 2249,
+          "previous": 12618,
+          "gate": "credit",
+          "gate_ns": 42849,
+          "transfer_ns": 8067
+        },
+        {
+          "id": 12618,
+          "previous": 12682,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 245
+        },
+        {
+          "id": 12682,
+          "previous": 12621,
+          "gate": "ack",
+          "gate_ns": 13212,
+          "transfer_ns": 2395
+        },
+        {
+          "id": 12621,
+          "previous": 11507,
+          "gate": "credit",
+          "gate_ns": 5424,
+          "transfer_ns": 15903
+        },
+        {
+          "id": 11507,
+          "previous": 11533,
+          "gate": "ack",
+          "gate_ns": 8955,
+          "transfer_ns": 10684
+        },
+        {
+          "id": 11533,
+          "previous": 7553,
+          "gate": "credit",
+          "gate_ns": 28114,
+          "transfer_ns": 26092
+        },
+        {
+          "id": 7553,
+          "previous": 8527,
+          "gate": "credit",
+          "gate_ns": 200,
+          "transfer_ns": 236
+        },
+        {
+          "id": 8527,
+          "previous": 1240,
+          "gate": "credit",
+          "gate_ns": 15813,
+          "transfer_ns": 9845
+        },
+        {
+          "id": 1240,
+          "previous": 1165,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 3345
+        },
+        {
+          "id": 1165,
+          "previous": 1143,
+          "gate": "ack",
+          "gate_ns": 4404,
+          "transfer_ns": 11765
+        },
+        {
+          "id": 1143,
+          "previous": 1153,
+          "gate": "ack",
+          "gate_ns": 4709,
+          "transfer_ns": 55897
+        },
+        {
+          "id": 1153,
+          "previous": 8404,
+          "gate": "credit",
+          "gate_ns": 8905,
+          "transfer_ns": 6098
+        },
+        {
+          "id": 8404,
+          "previous": 8499,
+          "gate": "ack",
+          "gate_ns": 10958,
+          "transfer_ns": 11404
+        },
+        {
+          "id": 8499,
+          "previous": 8388,
+          "gate": "ack",
+          "gate_ns": 12612,
+          "transfer_ns": 13405
+        },
+        {
+          "id": 8388,
+          "previous": 8442,
+          "gate": "ack",
+          "gate_ns": 10702,
+          "transfer_ns": 17922
+        },
+        {
+          "id": 8442,
+          "previous": 3005,
+          "gate": "credit",
+          "gate_ns": 6973,
+          "transfer_ns": 5415
+        },
+        {
+          "id": 3005,
+          "previous": 1430,
+          "gate": "credit",
+          "gate_ns": 9790,
+          "transfer_ns": 4978
+        },
+        {
+          "id": 1430,
+          "previous": 1151,
+          "gate": "credit",
+          "gate_ns": 8532,
+          "transfer_ns": 5918
+        },
+        {
+          "id": 1151,
+          "previous": 5549,
+          "gate": "credit",
+          "gate_ns": 20630,
+          "transfer_ns": 7662
+        },
+        {
+          "id": 5549,
+          "previous": 5516,
+          "gate": "ack",
+          "gate_ns": 17849,
+          "transfer_ns": 31437
+        },
+        {
+          "id": 5516,
+          "previous": 3903,
+          "gate": "credit",
+          "gate_ns": 8190,
+          "transfer_ns": 24778
+        },
+        {
+          "id": 3903,
+          "previous": 3839,
+          "gate": "ack",
+          "gate_ns": 10590,
+          "transfer_ns": 10331
+        },
+        {
+          "id": 3839,
+          "previous": 6517,
+          "gate": "credit",
+          "gate_ns": 26593,
+          "transfer_ns": 6955
+        },
+        {
+          "id": 6517,
+          "previous": 14978,
+          "gate": "credit",
+          "gate_ns": 13374,
+          "transfer_ns": 44644
+        },
+        {
+          "id": 14978,
+          "previous": 14957,
+          "gate": "ack",
+          "gate_ns": 4809,
+          "transfer_ns": 7530
+        },
+        {
+          "id": 14957,
+          "previous": 7919,
+          "gate": "credit",
+          "gate_ns": 6661,
+          "transfer_ns": 22450
+        },
+        {
+          "id": 7919,
+          "previous": 7963,
+          "gate": "ack",
+          "gate_ns": 11378,
+          "transfer_ns": 2037
+        },
+        {
+          "id": 7963,
+          "previous": 7880,
+          "gate": "ack",
+          "gate_ns": 16092,
+          "transfer_ns": 19177
+        },
+        {
+          "id": 7880,
+          "previous": 6356,
+          "gate": "credit",
+          "gate_ns": 21068,
+          "transfer_ns": 14162
+        },
+        {
+          "id": 6356,
+          "previous": 7335,
+          "gate": "credit",
+          "gate_ns": 5668,
+          "transfer_ns": 15372
+        },
+        {
+          "id": 7335,
+          "previous": 7245,
+          "gate": "ack",
+          "gate_ns": 7818,
+          "transfer_ns": 10185
+        },
+        {
+          "id": 7245,
+          "previous": 5541,
+          "gate": "credit",
+          "gate_ns": 5003,
+          "transfer_ns": 21905
+        },
+        {
+          "id": 5541,
+          "previous": 5543,
+          "gate": "ack",
+          "gate_ns": 10735,
+          "transfer_ns": 14359
+        },
+        {
+          "id": 5543,
+          "previous": 5584,
+          "gate": "ack",
+          "gate_ns": 7641,
+          "transfer_ns": 12386
+        },
+        {
+          "id": 5584,
+          "previous": 12632,
+          "gate": "credit",
+          "gate_ns": 9527,
+          "transfer_ns": 23381
+        },
+        {
+          "id": 12632,
+          "previous": 1061,
+          "gate": "credit",
+          "gate_ns": 1779,
+          "transfer_ns": 2524
+        },
+        {
+          "id": 1061,
+          "previous": 1042,
+          "gate": "ack",
+          "gate_ns": 1725,
+          "transfer_ns": 22872
+        },
+        {
+          "id": 1042,
+          "previous": 2106,
+          "gate": "credit",
+          "gate_ns": 3359,
+          "transfer_ns": 10905
+        },
+        {
+          "id": 2106,
+          "previous": 2032,
+          "gate": "ack",
+          "gate_ns": 19012,
+          "transfer_ns": 228
+        },
+        {
+          "id": 2032,
+          "previous": 2085,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 56768
+        },
+        {
+          "id": 2085,
+          "previous": 2081,
+          "gate": "ack",
+          "gate_ns": 25467,
+          "transfer_ns": 2003
+        },
+        {
+          "id": 2081,
+          "previous": 5709,
+          "gate": "credit",
+          "gate_ns": 11087,
+          "transfer_ns": 6465
+        },
+        {
+          "id": 5709,
+          "previous": 5608,
+          "gate": "ack",
+          "gate_ns": 7013,
+          "transfer_ns": 18063
+        },
+        {
+          "id": 5608,
+          "previous": 10137,
+          "gate": "credit",
+          "gate_ns": 6969,
+          "transfer_ns": 9474
+        },
+        {
+          "id": 10137,
+          "previous": 10146,
+          "gate": "ack",
+          "gate_ns": 5490,
+          "transfer_ns": 3524
+        },
+        {
+          "id": 10146,
+          "previous": 10835,
+          "gate": "credit",
+          "gate_ns": 6352,
+          "transfer_ns": 6157
+        },
+        {
+          "id": 10835,
+          "previous": 14935,
+          "gate": "credit",
+          "gate_ns": 8436,
+          "transfer_ns": 5418
+        },
+        {
+          "id": 14935,
+          "previous": 14936,
+          "gate": "ack",
+          "gate_ns": 14840,
+          "transfer_ns": 18765
+        },
+        {
+          "id": 14936,
+          "previous": 14973,
+          "gate": "ack",
+          "gate_ns": 15466,
+          "transfer_ns": 11901
+        },
+        {
+          "id": 14973,
+          "previous": 1288,
+          "gate": "credit",
+          "gate_ns": 6825,
+          "transfer_ns": 32375
+        },
+        {
+          "id": 1288,
+          "previous": 14373,
+          "gate": "credit",
+          "gate_ns": 6975,
+          "transfer_ns": 4884
+        },
+        {
+          "id": 14373,
+          "previous": 14382,
+          "gate": "ack",
+          "gate_ns": 12548,
+          "transfer_ns": 17758
+        },
+        {
+          "id": 14382,
+          "previous": 14441,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 19552
+        },
+        {
+          "id": 14441,
+          "previous": 14431,
+          "gate": "ack",
+          "gate_ns": 9331,
+          "transfer_ns": 2032
+        },
+        {
+          "id": 14431,
+          "previous": 7517,
+          "gate": "credit",
+          "gate_ns": 5509,
+          "transfer_ns": 8289
+        },
+        {
+          "id": 7517,
+          "previous": 15782,
+          "gate": "credit",
+          "gate_ns": 3703,
+          "transfer_ns": 2295
+        },
+        {
+          "id": 15782,
+          "previous": 1856,
+          "gate": "credit",
+          "gate_ns": 10172,
+          "transfer_ns": 23360
+        },
+        {
+          "id": 1856,
+          "previous": 1826,
+          "gate": "ack",
+          "gate_ns": 4900,
+          "transfer_ns": 3449
+        },
+        {
+          "id": 1826,
+          "previous": 1785,
+          "gate": "ack",
+          "gate_ns": 12043,
+          "transfer_ns": 17467
+        },
+        {
+          "id": 1785,
+          "previous": 1778,
+          "gate": "ack",
+          "gate_ns": 13104,
+          "transfer_ns": 8986
+        },
+        {
+          "id": 1778,
+          "previous": 10187,
+          "gate": "credit",
+          "gate_ns": 12183,
+          "transfer_ns": 56818
+        },
+        {
+          "id": 10187,
+          "previous": 7786,
+          "gate": "credit",
+          "gate_ns": 3022,
+          "transfer_ns": 4047
+        },
+        {
+          "id": 7786,
+          "previous": 7854,
+          "gate": "ack",
+          "gate_ns": 9548,
+          "transfer_ns": 18069
+        },
+        {
+          "id": 7854,
+          "previous": 4427,
+          "gate": "credit",
+          "gate_ns": 7380,
+          "transfer_ns": 9578
+        },
+        {
+          "id": 4427,
+          "previous": 3800,
+          "gate": "credit",
+          "gate_ns": 11275,
+          "transfer_ns": 7756
+        },
+        {
+          "id": 3800,
+          "previous": 5041,
+          "gate": "credit",
+          "gate_ns": 7985,
+          "transfer_ns": 5486
+        },
+        {
+          "id": 5041,
+          "previous": 5052,
+          "gate": "ack",
+          "gate_ns": 4395,
+          "transfer_ns": 6127
+        },
+        {
+          "id": 5052,
+          "previous": 5031,
+          "gate": "ack",
+          "gate_ns": 13259,
+          "transfer_ns": 1916
+        },
+        {
+          "id": 5031,
+          "previous": 7132,
+          "gate": "credit",
+          "gate_ns": 19590,
+          "transfer_ns": 5148
+        },
+        {
+          "id": 7132,
+          "previous": 7224,
+          "gate": "ack",
+          "gate_ns": 20838,
+          "transfer_ns": 14611
+        },
+        {
+          "id": 7224,
+          "previous": 15140,
+          "gate": "credit",
+          "gate_ns": 11336,
+          "transfer_ns": 10013
+        },
+        {
+          "id": 15140,
+          "previous": 3038,
+          "gate": "credit",
+          "gate_ns": 11552,
+          "transfer_ns": 2341
+        },
+        {
+          "id": 3038,
+          "previous": 5660,
+          "gate": "credit",
+          "gate_ns": 5009,
+          "transfer_ns": 8675
+        },
+        {
+          "id": 5660,
+          "previous": 3144,
+          "gate": "credit",
+          "gate_ns": 4406,
+          "transfer_ns": 14469
+        },
+        {
+          "id": 3144,
+          "previous": 3071,
+          "gate": "ack",
+          "gate_ns": 15846,
+          "transfer_ns": 25203
+        },
+        {
+          "id": 3071,
+          "previous": 3104,
+          "gate": "ack",
+          "gate_ns": 8118,
+          "transfer_ns": 16881
+        },
+        {
+          "id": 3104,
+          "previous": 3072,
+          "gate": "ack",
+          "gate_ns": 4625,
+          "transfer_ns": 8747
+        },
+        {
+          "id": 3072,
+          "previous": 11182,
+          "gate": "credit",
+          "gate_ns": 11994,
+          "transfer_ns": 9005
+        },
+        {
+          "id": 11182,
+          "previous": 10957,
+          "gate": "credit",
+          "gate_ns": 1625,
+          "transfer_ns": 4918
+        },
+        {
+          "id": 10957,
+          "previous": 11047,
+          "gate": "ack",
+          "gate_ns": 4887,
+          "transfer_ns": 254
+        },
+        {
+          "id": 11047,
+          "previous": 13109,
+          "gate": "credit",
+          "gate_ns": 4489,
+          "transfer_ns": 12281
+        },
+        {
+          "id": 13109,
+          "previous": 13157,
+          "gate": "ack",
+          "gate_ns": 17111,
+          "transfer_ns": 15020
+        },
+        {
+          "id": 13157,
+          "previous": 13129,
+          "gate": "ack",
+          "gate_ns": 9165,
+          "transfer_ns": 11152
+        },
+        {
+          "id": 13129,
+          "previous": 3491,
+          "gate": "credit",
+          "gate_ns": 24502,
+          "transfer_ns": 23567
+        },
+        {
+          "id": 3491,
+          "previous": 3484,
+          "gate": "ack",
+          "gate_ns": 8069,
+          "transfer_ns": 3958
+        },
+        {
+          "id": 3484,
+          "previous": 13470,
+          "gate": "credit",
+          "gate_ns": 9093,
+          "transfer_ns": 9860
+        },
+        {
+          "id": 13470,
+          "previous": 13464,
+          "gate": "ack",
+          "gate_ns": 9409,
+          "transfer_ns": 400
+        },
+        {
+          "id": 13464,
+          "previous": 13525,
+          "gate": "ack",
+          "gate_ns": 12205,
+          "transfer_ns": 14312
+        },
+        {
+          "id": 13525,
+          "previous": 5090,
+          "gate": "credit",
+          "gate_ns": 25647,
+          "transfer_ns": 8030
+        },
+        {
+          "id": 5090,
+          "previous": 5206,
+          "gate": "ack",
+          "gate_ns": 18009,
+          "transfer_ns": 6961
+        },
+        {
+          "id": 5206,
+          "previous": 5192,
+          "gate": "ack",
+          "gate_ns": 29597,
+          "transfer_ns": 7341
+        },
+        {
+          "id": 5192,
+          "previous": 5126,
+          "gate": "ack",
+          "gate_ns": 4405,
+          "transfer_ns": 25154
+        },
+        {
+          "id": 5126,
+          "previous": 5201,
+          "gate": "ack",
+          "gate_ns": 6750,
+          "transfer_ns": 22579
+        },
+        {
+          "id": 5201,
+          "previous": 5186,
+          "gate": "ack",
+          "gate_ns": 4606,
+          "transfer_ns": 5356
+        },
+        {
+          "id": 5186,
+          "previous": 5183,
+          "gate": "ack",
+          "gate_ns": 5813,
+          "transfer_ns": 6052
+        },
+        {
+          "id": 5183,
+          "previous": 14555,
+          "gate": "credit",
+          "gate_ns": 13723,
+          "transfer_ns": 8787
+        },
+        {
+          "id": 14555,
+          "previous": 14579,
+          "gate": "ack",
+          "gate_ns": 3165,
+          "transfer_ns": 4429
+        },
+        {
+          "id": 14579,
+          "previous": 14494,
+          "gate": "ack",
+          "gate_ns": 4405,
+          "transfer_ns": 7991
+        },
+        {
+          "id": 14494,
+          "previous": 14507,
+          "gate": "ack",
+          "gate_ns": 12790,
+          "transfer_ns": 8037
+        },
+        {
+          "id": 14507,
+          "previous": 14517,
+          "gate": "ack",
+          "gate_ns": 28490,
+          "transfer_ns": 7979
+        },
+        {
+          "id": 14517,
+          "previous": 6568,
+          "gate": "credit",
+          "gate_ns": 18782,
+          "transfer_ns": 7409
+        },
+        {
+          "id": 6568,
+          "previous": 6515,
+          "gate": "ack",
+          "gate_ns": 26889,
+          "transfer_ns": 3581
+        },
+        {
+          "id": 6515,
+          "previous": 6477,
+          "gate": "ack",
+          "gate_ns": 11839,
+          "transfer_ns": 6268
+        },
+        {
+          "id": 6477,
+          "previous": 7191,
+          "gate": "credit",
+          "gate_ns": 23817,
+          "transfer_ns": 75061
+        },
+        {
+          "id": 7191,
+          "previous": 2369,
+          "gate": "credit",
+          "gate_ns": 30783,
+          "transfer_ns": 33761
+        },
+        {
+          "id": 2369,
+          "previous": 13925,
+          "gate": "credit",
+          "gate_ns": 17942,
+          "transfer_ns": 24085
+        },
+        {
+          "id": 13925,
+          "previous": 13948,
+          "gate": "ack",
+          "gate_ns": 18981,
+          "transfer_ns": 226
+        },
+        {
+          "id": 13948,
+          "previous": 8051,
+          "gate": "credit",
+          "gate_ns": 14801,
+          "transfer_ns": 21602
+        },
+        {
+          "id": 8051,
+          "previous": 11195,
+          "gate": "credit",
+          "gate_ns": 3307,
+          "transfer_ns": 3719
+        },
+        {
+          "id": 11195,
+          "previous": 14470,
+          "gate": "credit",
+          "gate_ns": 8476,
+          "transfer_ns": 16984
+        },
+        {
+          "id": 14470,
+          "previous": 14439,
+          "gate": "ack",
+          "gate_ns": 45252,
+          "transfer_ns": 20500
+        },
+        {
+          "id": 14439,
+          "previous": 14385,
+          "gate": "ack",
+          "gate_ns": 1602,
+          "transfer_ns": 24370
+        },
+        {
+          "id": 14385,
+          "previous": 4485,
+          "gate": "credit",
+          "gate_ns": 5908,
+          "transfer_ns": 2137
+        },
+        {
+          "id": 4485,
+          "previous": 4486,
+          "gate": "ack",
+          "gate_ns": 8164,
+          "transfer_ns": 11106
+        },
+        {
+          "id": 4486,
+          "previous": 70,
+          "gate": "credit",
+          "gate_ns": 14083,
+          "transfer_ns": 5783
+        },
+        {
+          "id": 70,
+          "previous": 5213,
+          "gate": "credit",
+          "gate_ns": 8682,
+          "transfer_ns": 7328
+        },
+        {
+          "id": 5213,
+          "previous": 8811,
+          "gate": "credit",
+          "gate_ns": 11249,
+          "transfer_ns": 9024
+        },
+        {
+          "id": 8811,
+          "previous": null,
+          "gate": "credit",
+          "gate_ns": 3019,
+          "transfer_ns": 5236
+        }
+      ]
+    },
+    "completion_accounting": {
+      "first_payload_ns": 6816,
+      "payload_service_ns": 2809738,
+      "internal_nonpayload_ns": 341779,
+      "tail_after_port_ns": 8850
+    }
+  }
+]

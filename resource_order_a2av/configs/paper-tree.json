@@ -1,0 +1,12 @@
+{
+  "scale":"128", "topology":"tree", "engine":"legacy", "slots":1, "pool_mode":"shared",
+  "planning_timeout_s":1800, "network_timeout_s":120, "max_scans":4000,
+  "methods":["spreadout","spreadout-server","xor","xor-server","small-first","large-first","no-resource","scalar","isolated-group","resource-order"],
+  "cells":[
+    {"seed":83,"load":"zipf","kib_per_rank":4096},
+    {"seed":97,"load":"zipf","kib_per_rank":4096},
+    {"seed":109,"load":"zipf","kib_per_rank":4096},
+    {"seed":131,"load":"zipf","kib_per_rank":4096},
+    {"seed":149,"load":"zipf","kib_per_rank":4096}
+  ]
+}

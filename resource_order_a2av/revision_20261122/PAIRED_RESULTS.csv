@@ -1,0 +1,4 @@
+topology,slots,seed,best_simple,best_simple_ms,ours_ms,reduction_pct,scalar_reduction_pct
+tree,1,83,spreadout-server,3.81664,3.085569,19.15483252284732,6.251207723597496
+tree,2,83,spreadout,3.308967,2.945416,10.986842721610701,-2.728674167649059
+tree,4,83,large-first,3.060848,3.425177,-11.902877895276088,-8.086435648188473

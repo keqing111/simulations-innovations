@@ -1,0 +1,12 @@
+{
+  "seed": 181,
+  "mib": 4,
+  "shared_percent": 100,
+  "case": "s181-4m-shared100",
+  "method": "large-first",
+  "status": "planning",
+  "demand_sha256": "09abd775da559cc7bcaf940dbe74f4c384f0a52c5f890d4d001d6b64314fee8c",
+  "order_generation_s": 0.015530962002230808,
+  "preparation_s": 0.4505866760009667,
+  "diagnostic": {}
+}

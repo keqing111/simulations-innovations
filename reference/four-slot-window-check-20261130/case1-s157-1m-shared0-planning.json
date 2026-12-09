@@ -1,0 +1,382 @@
+{
+  "case": "case1-s157-1m-shared0",
+  "source": "/home/julius/fast/resource_order_a2av/results/four-slot-coordinated-20261130/case1-s157-1m-shared0",
+  "baseline_delivery_ns": 823945,
+  "source_plan_sha256": "e04f840dcae436424ca4ee81cbacc26c9aa9db0beaa8bab9220508fe8d202e45",
+  "status": "planning",
+  "order_generation_s": 0.49757238500387757,
+  "proxy_before_us": 713.5191599999999,
+  "proxy_after_us": 711.8190950000001,
+  "swaps": 57,
+  "passes": 5,
+  "diagnostic": {
+    "initial_cost_us": 713.5191599999999,
+    "final_cost_us": 711.8190950000001,
+    "passes": 5,
+    "swaps": [
+      {
+        "position": 0,
+        "decrease_us": 0.5970100000000116
+      },
+      {
+        "position": 2,
+        "decrease_us": 0.6032950000000028
+      },
+      {
+        "position": 3,
+        "decrease_us": 0.13074000000000296
+      },
+      {
+        "position": 6,
+        "decrease_us": 0.0864000000000047
+      },
+      {
+        "position": 22,
+        "decrease_us": 0.03260000000000218
+      },
+      {
+        "position": 25,
+        "decrease_us": 0.02692500000000031
+      },
+      {
+        "position": 33,
+        "decrease_us": 0.009524999999999118
+      },
+      {
+        "position": 34,
+        "decrease_us": 0.04408999999999974
+      },
+      {
+        "position": 35,
+        "decrease_us": 0.007929999999999993
+      },
+      {
+        "position": 37,
+        "decrease_us": 0.012719999999999843
+      },
+      {
+        "position": 39,
+        "decrease_us": 0.009754999999998404
+      },
+      {
+        "position": 44,
+        "decrease_us": 0.0077550000000004005
+      },
+      {
+        "position": 45,
+        "decrease_us": 0.008785000000000487
+      },
+      {
+        "position": 46,
+        "decrease_us": 0.0181300000000002
+      },
+      {
+        "position": 47,
+        "decrease_us": 0.009830000000000005
+      },
+      {
+        "position": 69,
+        "decrease_us": 0.008055000000000145
+      },
+      {
+        "position": 72,
+        "decrease_us": 0.0036399999999998656
+      },
+      {
+        "position": 73,
+        "decrease_us": 0.0006750000000002032
+      },
+      {
+        "position": 75,
+        "decrease_us": 0.000380000000000269
+      },
+      {
+        "position": 81,
+        "decrease_us": 0.0034849999999999604
+      },
+      {
+        "position": 86,
+        "decrease_us": 0.0013150000000001771
+      },
+      {
+        "position": 89,
+        "decrease_us": 0.0013849999999999696
+      },
+      {
+        "position": 95,
+        "decrease_us": 0.0009399999999999409
+      },
+      {
+        "position": 96,
+        "decrease_us": 0.0019699999999998052
+      },
+      {
+        "position": 97,
+        "decrease_us": 0.0007049999999999557
+      },
+      {
+        "position": 98,
+        "decrease_us": 0.00509499999999985
+      },
+      {
+        "position": 100,
+        "decrease_us": 0.0021700000000000053
+      },
+      {
+        "position": 106,
+        "decrease_us": 0.00020999999999982144
+      },
+      {
+        "position": 107,
+        "decrease_us": 0.0005049999999999777
+      },
+      {
+        "position": 108,
+        "decrease_us": 0.00010999999999983245
+      },
+      {
+        "position": 109,
+        "decrease_us": 0.0008550000000000502
+      },
+      {
+        "position": 110,
+        "decrease_us": 0.00021500000000007624
+      },
+      {
+        "position": 111,
+        "decrease_us": 0.001374999999999904
+      },
+      {
+        "position": 112,
+        "decrease_us": 0.0008700000000001484
+      },
+      {
+        "position": 114,
+        "decrease_us": 0.0022449999999998305
+      },
+      {
+        "position": 115,
+        "decrease_us": 0.0027450000000002195
+      },
+      {
+        "position": 116,
+        "decrease_us": 0.0006250000000000977
+      },
+      {
+        "position": 119,
+        "decrease_us": 0.001060000000000061
+      },
+      {
+        "position": 124,
+        "decrease_us": 9.99999999995449e-06
+      },
+      {
+        "position": 114,
+        "decrease_us": 0.0003500000000000725
+      },
+      {
+        "position": 112,
+        "decrease_us": 0.001194999999999835
+      },
+      {
+        "position": 106,
+        "decrease_us": 5.000000000032756e-06
+      },
+      {
+        "position": 97,
+        "decrease_us": 0.0025650000000001505
+      },
+      {
+        "position": 96,
+        "decrease_us": 0.00011500000000008725
+      },
+      {
+        "position": 94,
+        "decrease_us": 0.0009399999999999409
+      },
+      {
+        "position": 82,
+        "decrease_us": 0.0012849999999997586
+      },
+      {
+        "position": 68,
+        "decrease_us": 0.00153499999999962
+      },
+      {
+        "position": 46,
+        "decrease_us": 0.0050400000000001555
+      },
+      {
+        "position": 45,
+        "decrease_us": 0.005424999999999347
+      },
+      {
+        "position": 36,
+        "decrease_us": 0.015539999999999665
+      },
+      {
+        "position": 46,
+        "decrease_us": 0.009344999999999715
+      },
+      {
+        "position": 49,
+        "decrease_us": 0.008960000000000523
+      },
+      {
+        "position": 101,
+        "decrease_us": 0.0003149999999998432
+      },
+      {
+        "position": 107,
+        "decrease_us": 0.0001100000000000545
+      },
+      {
+        "position": 110,
+        "decrease_us": 0.0005300000000001415
+      },
+      {
+        "position": 115,
+        "decrease_us": 0.0004450000000000287
+      },
+      {
+        "position": 114,
+        "decrease_us": 0.00023499999999976318
+      }
+    ],
+    "slots": 4,
+    "matching_order": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      5,
+      7,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      22,
+      24,
+      26,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      38,
+      33,
+      37,
+      40,
+      39,
+      41,
+      42,
+      43,
+      45,
+      48,
+      47,
+      46,
+      44,
+      50,
+      49,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      70,
+      68,
+      69,
+      71,
+      73,
+      74,
+      72,
+      76,
+      75,
+      77,
+      78,
+      79,
+      80,
+      82,
+      83,
+      81,
+      84,
+      85,
+      87,
+      86,
+      88,
+      90,
+      89,
+      91,
+      92,
+      93,
+      96,
+      94,
+      99,
+      97,
+      98,
+      95,
+      101,
+      102,
+      100,
+      103,
+      104,
+      105,
+      108,
+      109,
+      107,
+      110,
+      112,
+      111,
+      106,
+      113,
+      117,
+      116,
+      115,
+      114,
+      118,
+      120,
+      119,
+      121,
+      122,
+      123,
+      125,
+      124,
+      126
+    ],
+    "matchings": 127,
+    "resources": 300,
+    "capacity_bound_us": 708.2051199999995,
+    "interpretation": "resource overlap score only; not predicted ns-3 completion time",
+    "export": "unchanged whole messages and matching groups; FIFO order only"
+  }
+}

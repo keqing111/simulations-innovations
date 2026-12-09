@@ -1,0 +1,237 @@
+{
+  "conditions": 8,
+  "rows": [
+    {
+      "case": "case4-s157-4m-shared25",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-order-20261130/case4-s157-4m-shared25",
+      "delivery_ms": 3.201362,
+      "coordinated_ms": 3.558626,
+      "spreadout_ms": 3.459227,
+      "lpt_ms": 4.462192,
+      "reduction_vs_spreadout_percent": 7.454411057730526,
+      "reduction_vs_lpt_percent": 28.25584376467889,
+      "reduction_vs_coordinated_percent": 10.03938036759131,
+      "proxy_before_us": 2978.25554,
+      "proxy_after_us": 2956.6497950000003,
+      "swaps": 33,
+      "passes": 4,
+      "tail": {
+        "src": 107,
+        "dst": 32,
+        "bytes": 5647,
+        "data_release": 3183522,
+        "data_ready": 3201362
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": -340349,
+        "delta_duration_ns": -14705,
+        "old_tail_slack_ns": 2210,
+        "collective_delta_ns": -357264
+      }
+    },
+    {
+      "case": "case7-four-slot-fixed-tree-hotspot83-20261130",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-order-20261130/case7-four-slot-fixed-tree-hotspot83-20261130",
+      "delivery_ms": 3.987533,
+      "coordinated_ms": 4.035345,
+      "spreadout_ms": 5.245245,
+      "lpt_ms": 5.285152,
+      "reduction_vs_spreadout_percent": 23.97813638829073,
+      "reduction_vs_lpt_percent": 24.552160467664883,
+      "reduction_vs_coordinated_percent": 1.1848305411309323,
+      "proxy_before_us": 3794.61525,
+      "proxy_after_us": 3610.254185,
+      "swaps": 73,
+      "passes": 9,
+      "tail": {
+        "src": 127,
+        "dst": 30,
+        "bytes": 1134957,
+        "data_release": 3935202,
+        "data_ready": 3987533
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": -37496,
+        "delta_duration_ns": -10316,
+        "old_tail_slack_ns": 0,
+        "collective_delta_ns": -47812
+      }
+    },
+    {
+      "case": "case0-s157-1m-shared100",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-order-20261130/case0-s157-1m-shared100",
+      "delivery_ms": 0.907689,
+      "coordinated_ms": 0.937991,
+      "spreadout_ms": 0.920769,
+      "lpt_ms": 4.328184,
+      "reduction_vs_spreadout_percent": 1.420551734474118,
+      "reduction_vs_lpt_percent": 79.02841006759417,
+      "reduction_vs_coordinated_percent": 3.2305214015912687,
+      "proxy_before_us": 941.6167,
+      "proxy_after_us": 893.3544549999999,
+      "swaps": 105,
+      "passes": 7,
+      "tail": {
+        "src": 125,
+        "dst": 63,
+        "bytes": 283714,
+        "data_release": 888718,
+        "data_ready": 907689
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": -30187,
+        "delta_duration_ns": -115,
+        "old_tail_slack_ns": 0,
+        "collective_delta_ns": -30302
+      }
+    },
+    {
+      "case": "case1-s157-1m-shared0",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-check-20261130/case1-s157-1m-shared0",
+      "delivery_ms": 0.828065,
+      "coordinated_ms": 0.823945,
+      "spreadout_ms": 0.862363,
+      "lpt_ms": 0.90379,
+      "reduction_vs_spreadout_percent": 3.9772114527177105,
+      "reduction_vs_lpt_percent": 8.37860564954248,
+      "reduction_vs_coordinated_percent": -0.5000333760141862,
+      "proxy_before_us": 713.5191599999999,
+      "proxy_after_us": 711.8190950000001,
+      "swaps": 57,
+      "passes": 5,
+      "tail": {
+        "src": 37,
+        "dst": 120,
+        "bytes": 849,
+        "data_release": 823562,
+        "data_ready": 828065
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": 4133,
+        "delta_duration_ns": 0,
+        "old_tail_slack_ns": 13,
+        "collective_delta_ns": 4120
+      }
+    },
+    {
+      "case": "case2-s157-1m-shared25",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-check-20261130/case2-s157-1m-shared25",
+      "delivery_ms": 0.79535,
+      "coordinated_ms": 0.789177,
+      "spreadout_ms": 0.849779,
+      "lpt_ms": 2.390549,
+      "reduction_vs_spreadout_percent": 6.405077084747912,
+      "reduction_vs_lpt_percent": 66.72939981569087,
+      "reduction_vs_coordinated_percent": -0.7822072868317154,
+      "proxy_before_us": 746.70726,
+      "proxy_after_us": 739.3733000000001,
+      "swaps": 38,
+      "passes": 3,
+      "tail": {
+        "src": 89,
+        "dst": 63,
+        "bytes": 71622,
+        "data_release": 788645,
+        "data_ready": 795350
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": 10145,
+        "delta_duration_ns": -1419,
+        "old_tail_slack_ns": 2553,
+        "collective_delta_ns": 6173
+      }
+    },
+    {
+      "case": "case3-s157-4m-shared0",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-check-20261130/case3-s157-4m-shared0",
+      "delivery_ms": 3.404622,
+      "coordinated_ms": 3.357501,
+      "spreadout_ms": 3.616721,
+      "lpt_ms": 3.415636,
+      "reduction_vs_spreadout_percent": 5.864400378132572,
+      "reduction_vs_lpt_percent": 0.32245824789292055,
+      "reduction_vs_coordinated_percent": -1.403454533595072,
+      "proxy_before_us": 2854.0801150000007,
+      "proxy_after_us": 2847.2996250000006,
+      "swaps": 42,
+      "passes": 4,
+      "tail": {
+        "src": 109,
+        "dst": 34,
+        "bytes": 3491,
+        "data_release": 3399816,
+        "data_ready": 3404622
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": 49024,
+        "delta_duration_ns": -4,
+        "old_tail_slack_ns": 1899,
+        "collective_delta_ns": 47121
+      }
+    },
+    {
+      "case": "case5-s157-4m-shared100",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-check-20261130/case5-s157-4m-shared100",
+      "delivery_ms": 3.853015,
+      "coordinated_ms": 4.073033,
+      "spreadout_ms": 4.357984,
+      "lpt_ms": 5.149395,
+      "reduction_vs_spreadout_percent": 11.587215556550923,
+      "reduction_vs_lpt_percent": 25.175384681113023,
+      "reduction_vs_coordinated_percent": 5.40182218017875,
+      "proxy_before_us": 3791.171015,
+      "proxy_after_us": 3586.4738850000003,
+      "swaps": 112,
+      "passes": 7,
+      "tail": {
+        "src": 20,
+        "dst": 63,
+        "bytes": 1134974,
+        "data_release": 3774200,
+        "data_ready": 3853015
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": -180192,
+        "delta_duration_ns": -18428,
+        "old_tail_slack_ns": 21398,
+        "collective_delta_ns": -220018
+      }
+    },
+    {
+      "case": "case6-four-slot-fixed-tree-pilot-20261130",
+      "status": "success",
+      "result_path": "/home/julius/fast/resource_order_a2av/results/four-slot-window-check-20261130/case6-four-slot-fixed-tree-pilot-20261130",
+      "delivery_ms": 3.126309,
+      "coordinated_ms": 3.219508,
+      "spreadout_ms": 3.294649,
+      "lpt_ms": 3.184645,
+      "reduction_vs_spreadout_percent": 5.10949724841705,
+      "reduction_vs_lpt_percent": 1.831789728525468,
+      "reduction_vs_coordinated_percent": 2.89482119628216,
+      "proxy_before_us": 2757.22146,
+      "proxy_after_us": 2746.629025,
+      "swaps": 32,
+      "passes": 5,
+      "tail": {
+        "src": 36,
+        "dst": 90,
+        "bytes": 1134957,
+        "data_release": 4500,
+        "data_ready": 3126309
+      },
+      "tail_accounting_ns": {
+        "delta_start_ns": -178,
+        "delta_duration_ns": 317048,
+        "old_tail_slack_ns": 410069,
+        "collective_delta_ns": -93199
+      }
+    }
+  ]
+}
